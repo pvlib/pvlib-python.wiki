@@ -1,4 +1,4 @@
-Stub. See [IPython](https://github.com/ipython/ipython/wiki/Dev:-Index) and [pandas](https://github.com/pydata/pandas/wiki) for inspiration.
+Stub. See [IPython](https://github.com/ipython/ipython/wiki/Dev:-Index), [pandas](https://github.com/pydata/pandas/wiki), and [Sandia-Labs/PVLIB_Python#33](https://github.com/Sandia-Labs/PVLIB_Python/issues/33) for inspiration.
 
 Improving the documentation and the unit tests is a great way to get started and to get experience using git/github.
 
