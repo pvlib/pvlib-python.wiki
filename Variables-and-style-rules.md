@@ -1,5 +1,5 @@
-| variable             | description |
-| -------------------- |:-----------:| 
+| variable             | description | comment |
+| -------------------- |-------------|---------| 
 | in_plane_skydiffuse | |
 | tz | timezone | 
 | dni | diffuse normal irradiation |
