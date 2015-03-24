@@ -2,7 +2,7 @@
 | -------------------- |-------------|---------| 
 | in_plane_skydiffuse | |
 | tz | timezone | 
-| dni | diffuse normal irradiation |
+| dni | direct normal irradiation |
 | ghi | global horizontal irradiation |
 | aoi | angle of incident |
 |airmass | airmass |
