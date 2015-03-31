@@ -11,7 +11,7 @@
 | aoi_projection | cos(aoi) | |
 |airmass | airmass | |
 |airmass_relative or relative_airmass | relative airmass | wholmgren: does anybody prefer an order? |
-|airmass_relative or relative_airmass | absolute airmass | |
+|airmass_absolute or absolute_airmass | absolute airmass | |
 |ground_diffuse or poa_ground_diffuse | in plane ground reflected irradiation |  |
 | poa_direct | direct/beam irradiation in plane | |
 | poa_diffuse | total diffuse irradiation in plane. sum of ground and sky diffuse. | |
