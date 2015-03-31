@@ -1,8 +1,8 @@
 | variable             | description | comment |
 | -------------------- |-------------|---------| 
 | tz | timezone | | 
-| lat or latitude | latitude | |
-| lon or long or longitude | longitude | |
+| latitude | latitude | |
+| longitude | longitude | |
 | dni | direct normal irradiance | |
 | dni_et | direct normal irradiance at top of atmosphere (extraterrestrial) | uvchik: Is 'et' obvious? Or better something like 'extra' oder 'extrat'? wholmgren: maybe extra is better. |
 | dhi | diffuse horizontal irradiance | |
