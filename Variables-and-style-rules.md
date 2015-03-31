@@ -12,11 +12,11 @@
 |airmass | airmass | |
 |airmass_relative or relative_airmass | relative airmass | wholmgren: does anybody prefer an order? |
 |airmass_relative or relative_airmass | absolute airmass | |
-|ground_diffuse or e_ground_diffuse | in plane ground reflected irradiation |  |
-| e_direct | direct/beam irradiation in plane | |
-| e_diffuse | total diffuse irradiation in plane. sum of ground and sky diffuse. | |
-| e or e_global | global irradiation in plane. sum of diffuse and beam projection. | wholmgren: or irrad_* or *_irrad, uvchik: I thought it would be consistent using the 'e' or irrad_diffuse and irrad_direct|
-| sky_diffuse or e_sky_diffuse | diffuse irradiation in plane from scattered light in the atmosphere (without ground reflected irradiation) ||
+|ground_diffuse or poa_ground_diffuse | in plane ground reflected irradiation |  |
+| poa_direct | direct/beam irradiation in plane | |
+| poa_diffuse | total diffuse irradiation in plane. sum of ground and sky diffuse. | |
+| poa_global | global irradiation in plane. sum of diffuse and beam projection. | |
+| sky_diffuse or poa_sky_diffuse | diffuse irradiation in plane from scattered light in the atmosphere (without ground reflected irradiation) ||
 | surf_tilt or surface_tilt | tilt angle of the surface | |
 | surf_az or surf_azimuth or surface_azimuth | azimuth angle of the surface | |
 | sun_zen or sun_zenith or solar_zenith | zenith angle of the sun | |
