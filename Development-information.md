@@ -9,6 +9,7 @@ Here are a few ideas for how people new to pvlib-python, git, or even Python its
 * Improving the documentation and the unit tests are great ways to get started and to get experience using git/github.
 * Improve the tutorials or write new ones that demonstrate how to use pvlib-python in your area of expertise.
 * If you have MATLAB experience, you might be able to help us keep pvlib-python up to date with PVLIB_MATLAB or help us develop common unit tests. For more, see [here](https://github.com/pvlib/pvlib-python/issues/2) and [here](https://github.com/pvlib/pvlib-python/issues/3).
+* Tell your friends and colleagues about pvlib-python.
 
 Development guidelines
 ----------------------
