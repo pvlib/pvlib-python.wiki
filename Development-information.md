@@ -15,12 +15,12 @@ Development guidelines
 ----------------------
 The pvlib-python development process usually looks something like this:
 
-1. Create an issue and get initial feedback from users and admins.
-2. Fork the the repo and start your development, preferably in a clean virtual environment. This [astropy guide](http://astropy.readthedocs.org/en/latest/development/workflow/virtual_pythons.html) is a good reference for virtual environments.
+1. Create an issue and get initial feedback from users and maintainers.
+2. Fork the the repo and start your development, preferably in a clean environment. This [astropy guide](http://astropy.readthedocs.org/en/latest/development/workflow/virtual_pythons.html) is a good reference for virtual environments. If you use [Anaconda](https://store.continuum.io/cshop/anaconda/) / [conda](http://conda.pydata.org/docs/index.html) have a look at [this page](http://conda.pydata.org/docs/faq.html#env) 
 2. Some pull requests should be started before you're finished with your improvements. This gives everybody an easy way to comment on the code and can make the process more efficient.
 2. You must include documentation and unit tests for any new or improved code.
 
-The administrators will follow this same procedure, rather than making direct commits to the main repo. Exceptions may be made for extremely minor changes, such as fixing documentation typos.
+The maintainers will follow this same procedure, rather than making direct commits to the main repo. Exceptions may be made for extremely minor changes, such as fixing documentation typos.
 
 This wiki
 ---------
