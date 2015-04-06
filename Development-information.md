@@ -15,12 +15,14 @@ Development guidelines
 ----------------------
 The pvlib-python development process usually looks something like this:
 
-1. Create an issue and get initial feedback from users and maintainers.
+1. Create an issue and get initial feedback from users and maintainers. If the issue is a bug report, please include the minimum amount of code needed to reproduce the problem and the output.
 2. Fork the the repo and start your development, preferably in a clean environment. This [astropy guide](http://astropy.readthedocs.org/en/latest/development/workflow/virtual_pythons.html) is a good reference for virtual environments. If you use [Anaconda](https://store.continuum.io/cshop/anaconda/) / [conda](http://conda.pydata.org/docs/index.html) have a look at [this page](http://conda.pydata.org/docs/faq.html#env) 
 2. Some pull requests should be started before you're finished with your improvements. This gives everybody an easy way to comment on the code and can make the process more efficient.
 2. You must include documentation and unit tests for any new or improved code.
 
 The maintainers will follow this same procedure, rather than making direct commits to the main repo. Exceptions may be made for extremely minor changes, such as fixing documentation typos.
+
+We modeled many of our standards and workflows on the [``pandas``](https://github.com/pydata/pandas) project. Most of the information in the [``pandas`` wiki](https://github.com/pydata/pandas/wiki) applies here as well. It has a lot of great pages including [git workflows](https://github.com/pydata/pandas/wiki/Git-Workflows) for [Contributing](https://github.com/pydata/pandas/wiki/Contributing), [documentation](https://github.com/pydata/pandas/wiki/Documenting-new-features-and-bug-fixes), and a [FAQ](https://github.com/pydata/pandas/wiki/Pandas-Development-FAQ).
 
 This wiki
 ---------
