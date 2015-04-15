@@ -23,5 +23,5 @@
 | surface_azimuth| azimuth angle of the surface | |
 | solar_zenith| zenith angle of the sun | |
 | solar_azimuth| azimuth angle of the sun | |
-| temp_cell| temperature of the cell in Kelvin | likewise, temp_module, temp_air. jforbess: Does it have to be Kelvin? The data will never be recorded in Kelvin. |
+| temp_cell| temperature of the cell | likewise, temp_module, temp_air. |
 | **voltage_mpp** | module voltage at the maximum power point |likewise: current, power. jforbess: I prefer the latter. Also, here I actually prefer v_mp, i_mp and p_mp, if that's still a possibility, but I understand if it's too far outside guidelines.| |
