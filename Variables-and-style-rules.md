@@ -2,11 +2,11 @@
 
 | variable             | description | comment |
 | -------------------- |-------------|---------| 
-| **tz or timezone**| timezone | jforbess: *shrug* | 
+| tz | timezone | | 
 | latitude | latitude | |
 | longitude | longitude | |
 | dni | direct normal irradiance | |
-| **dni_et**| direct normal irradiance at top of atmosphere (extraterrestrial) | uvchik: Is 'et' obvious? Or better something like 'extra' oder 'extrat'? wholmgren: maybe extra is better. jforbess: agree extra is better|
+| **dni_extra**| direct normal irradiance at top of atmosphere (extraterrestrial) | wholmgren: would also consider dni_extraterrestrial or dni_extraterr |
 | dhi | diffuse horizontal irradiance | |
 | ghi | global horizontal irradiance | |
 | aoi | angle of incidence | |
