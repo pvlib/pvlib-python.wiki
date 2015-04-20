@@ -24,6 +24,10 @@ The maintainers will follow this same procedure, rather than making direct commi
 
 We modeled many of our standards and workflows on the [``pandas``](https://github.com/pydata/pandas) project. Most of the information in the [``pandas`` wiki](https://github.com/pydata/pandas/wiki) applies here as well. It has a lot of great pages including [git workflows](https://github.com/pydata/pandas/wiki/Git-Workflows) for [Contributing](https://github.com/pydata/pandas/wiki/Contributing), [documentation](https://github.com/pydata/pandas/wiki/Documenting-new-features-and-bug-fixes), and a [FAQ](https://github.com/pydata/pandas/wiki/Pandas-Development-FAQ).
 
+Releases
+--------
+For now, see the pandas [Release Checklist](https://github.com/pydata/pandas/wiki/Release-Checklist).
+
 This wiki
 ---------
 If this wiki is unclear, help us improve it! Consider looking at [IPython](https://github.com/ipython/ipython/wiki/Dev:-Index), [pandas](https://github.com/pydata/pandas/wiki), and [Sandia-Labs/PVLIB_Python#33](https://github.com/Sandia-Labs/PVLIB_Python/issues/33) for inspiration.
