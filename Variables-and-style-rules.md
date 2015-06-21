@@ -6,7 +6,7 @@
 | latitude | latitude | |
 | longitude | longitude | |
 | dni | direct normal irradiance | |
-| **dni_extra**| direct normal irradiance at top of atmosphere (extraterrestrial) | wholmgren: would also consider dni_extraterrestrial or dni_extraterr |
+| dni_extra | direct normal irradiance at top of atmosphere (extraterrestrial) | |
 | dhi | diffuse horizontal irradiance | |
 | ghi | global horizontal irradiance | |
 | aoi | angle of incidence | |
@@ -18,10 +18,16 @@
 | poa_direct | direct/beam irradiation in plane | |
 | poa_diffuse | total diffuse irradiation in plane. sum of ground and sky diffuse. | |
 | poa_global | global irradiation in plane. sum of diffuse and beam projection. | |
-| poa_sky_diffuse | diffuse irradiation in plane from scattered light in the atmosphere (without ground reflected irradiation) ||
+| poa_sky_diffuse | diffuse irradiation in plane from scattered light in the atmosphere (without ground reflected irradiation) | |
 | surface_tilt| tilt angle of the surface | |
 | surface_azimuth| azimuth angle of the surface | |
 | solar_zenith| zenith angle of the sun | |
 | solar_azimuth| azimuth angle of the sun | |
-| temp_cell| temperature of the cell | likewise, temp_module, temp_air. |
-| **voltage_mpp** | module voltage at the maximum power point |likewise: current, power. jforbess: I prefer the latter. Also, here I actually prefer v_mp, i_mp and p_mp, if that's still a possibility, but I understand if it's too far outside guidelines.| |
+| temp_cell | temperature of the cell | |
+| temp_module | temperature of the module | |
+| temp_air | temperature of the air | |
+| temp_dew | dewpoint temperature | |
+| relative_humidity | relative humidity | |
+| v_mp, i_mp, p_mp | module voltage, current, power at the maximum power point | |
+| v_oc | open circuit module voltage | |
+| i_sc | short circuit module current | |
