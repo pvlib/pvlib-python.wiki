@@ -31,3 +31,9 @@
 | v_mp, i_mp, p_mp | module voltage, current, power at the maximum power point | |
 | v_oc | open circuit module voltage | |
 | i_sc | short circuit module current | |
+| i_x, i_xx | Sandia Array Performance Model IV curve parameters | |
+| e_e | effective irradiance | |
+| i_l | photocurrent | |
+| i_0 | diode saturation current | |
+| r_s | series resistance | |
+| r_sh | shunt resistance | |
