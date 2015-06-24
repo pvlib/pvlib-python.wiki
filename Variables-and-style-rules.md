@@ -32,8 +32,8 @@
 | v_oc | open circuit module voltage | |
 | i_sc | short circuit module current | |
 | i_x, i_xx | Sandia Array Performance Model IV curve parameters | |
-| e_e | effective irradiance | |
-| i_l | photocurrent | |
-| i_0 | diode saturation current | |
-| r_s | series resistance | |
-| r_sh | shunt resistance | |
+| effective_irradiance | effective irradiance | |
+| photocurrent | photocurrent | |
+| saturation_current | diode saturation current | |
+| resistance_series | series resistance | |
+| resistance_shunt | shunt resistance | |
