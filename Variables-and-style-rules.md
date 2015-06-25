@@ -14,6 +14,9 @@
 |airmass | airmass | |
 | airmass_relative | relative airmass | |
 | airmass_absolute  | absolute airmass | |
+| zenith | solar zenith angle in degrees | |
+| apparent_zenith | refraction-corrected solar zenith angle in degrees | |
+| azimuth | solar azimuth angle in degrees East of North | |
 | poa_ground_diffuse| in plane ground reflected irradiation |  |
 | poa_direct | direct/beam irradiation in plane | |
 | poa_diffuse | total diffuse irradiation in plane. sum of ground and sky diffuse. | |
