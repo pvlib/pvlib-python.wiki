@@ -14,9 +14,6 @@
 |airmass | airmass | |
 | airmass_relative | relative airmass | |
 | airmass_absolute  | absolute airmass | |
-| zenith | solar zenith angle in degrees | |
-| apparent_zenith | refraction-corrected solar zenith angle in degrees | |
-| azimuth | solar azimuth angle in degrees East of North | |
 | poa_ground_diffuse| in plane ground reflected irradiation |  |
 | poa_direct | direct/beam irradiation in plane | |
 | poa_diffuse | total diffuse irradiation in plane. sum of ground and sky diffuse. | |
@@ -24,8 +21,9 @@
 | poa_sky_diffuse | diffuse irradiation in plane from scattered light in the atmosphere (without ground reflected irradiation) | |
 | surface_tilt| tilt angle of the surface | |
 | surface_azimuth| azimuth angle of the surface | |
-| solar_zenith| zenith angle of the sun | |
-| solar_azimuth| azimuth angle of the sun | |
+| solar_zenith| zenith angle of the sun in degrees | |
+| apparent_zenith | refraction-corrected solar zenith angle in degrees | |
+| solar_azimuth| azimuth angle of the sun in degrees East of North | |
 | temp_cell | temperature of the cell | |
 | temp_module | temperature of the module | |
 | temp_air | temperature of the air | |
