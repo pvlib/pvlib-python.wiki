@@ -19,4 +19,6 @@ The package is now installable with ``conda install -c http://conda.anaconda.org
 
 Do a few tests.
 
+Update Zenodo badge.
+
 Add ``dev`` to the version name.
