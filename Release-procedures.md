@@ -1,12 +1,15 @@
 This wiki has notes on how to release new versions of pvlib-python.
 
-Remove ``dev`` from the version name.
+Finalize version
+----------------
+1. Remove ``dev`` from the version name.
+2. Update release date on the what's new page.
 
 Upload to PyPI
 --------------
 @Calama-Consulting should fill this in.
 
-The package is now installable with ``pip install pvlib``
+The package is now installable with ``pip install pvlib`` Test it!
 
 Upload to Anaconda.org
 ----------------------
@@ -15,10 +18,9 @@ Upload to Anaconda.org
 2. Convert the build to other system types (for all Python versions) with something similar to: ``conda convert --platform all /Users/holmgren/anaconda/conda-bld/osx-64/pvlib-0.1.0-py* --output-dir outputdir/``
 2. Upload to Anaconda.org: ``binstar upload -u pvlib outputdir/*/*.bz2 --interactive``
 
-The package is now installable with ``conda install -c http://conda.anaconda.org/pvlib pvlib``
+The package is now installable with ``conda install -c http://conda.anaconda.org/pvlib pvlib`` Test it!
 
-Do a few tests.
-
-Update Zenodo badge.
-
-Add ``dev`` to the version name.
+Start new version
+-----------------
+2. Update Zenodo badge.
+2. Add ``dev`` to the version name.
