@@ -15,6 +15,7 @@ The package is now installable with ``pip install pvlib`` Test it!
 
 Upload to Anaconda.org
 ----------------------
+1. Make and activate a clean conda environment.
 1. In a non-pvlib directory, ``conda skeleton pypi pvlib``
 2. Build the package for your system type for multiple Python versions: ``conda build --py 2.7 --py 3.3 --py 3.4 pvlib/``
 2. Convert the build to other system types (for all Python versions) with something similar to: ``conda convert --platform all /Users/holmgren/anaconda/conda-bld/osx-64/pvlib-0.1.0-py* --output-dir outputdir/``
