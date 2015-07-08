@@ -7,7 +7,9 @@ Finalize version
 
 Upload to PyPI
 --------------
-@Calama-Consulting should fill this in.
+From the root pvlib-python directory...
+1. If you're not already registered, you'll need to ``python setup.py register``.
+2. ``python setup.py sdist upload``
 
 The package is now installable with ``pip install pvlib`` Test it!
 
