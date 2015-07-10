@@ -7,7 +7,8 @@ Finalize version
 
 Upload to PyPI
 --------------
-From the root pvlib-python directory...
+From the root pvlib-python directory:
+
 1. If you're not already registered, you'll need to ``python setup.py register``.
 2. ``python setup.py sdist upload``
 
