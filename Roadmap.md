@@ -1,3 +1,5 @@
+This page may serve as functional roadmap to defined features and issues to be implemented with each version.
+
 # Short-term
 
 ## 0.2.2
