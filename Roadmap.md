@@ -1,5 +1,7 @@
 This page may serve as functional roadmap to defined features and issues to be implemented with each version.
 
+Related to this are [Scope and Limitations](https://github.com/pvlib/pvlib-python/wiki/Scope-and-Limitations).
+
 # Short-term
 
 ## 0.2.2
