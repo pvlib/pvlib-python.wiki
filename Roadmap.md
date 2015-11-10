@@ -8,7 +8,7 @@
 
 ## 0.2.3
 
-1. https://github.com/pvlib/pvlib-python/issues/84 / https://github.com/pvlib/pvlib-python/pull/88
+1. Basic system modelling https://github.com/pvlib/pvlib-python/issues/84 / https://github.com/pvlib/pvlib-python/pull/88
 
 # Mid-term
 
