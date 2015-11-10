@@ -2,7 +2,9 @@
 
 ## 0.2.2
 
-1. API refractor & stabilisation: https://github.com/pvlib/pvlib-python/pull/93
+1. API refractor & stabilisation: https://github.com/pvlib/pvlib-python/pull/93, include issues:
+
+    a. add required work...
 
 ## 0.2.3
 
