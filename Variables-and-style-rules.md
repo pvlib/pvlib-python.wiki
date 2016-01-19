@@ -38,3 +38,4 @@
 | saturation_current | diode saturation current | |
 | resistance_series | series resistance | |
 | resistance_shunt | shunt resistance | |
+| wind_speed | wind speed |
