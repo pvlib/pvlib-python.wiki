@@ -9,8 +9,7 @@ Upload to PyPI
 --------------
 From the root pvlib-python directory:
 
-1. If you're not already registered, you'll need to ``python setup.py register``.
-2. ``python setup.py sdist upload``
+1. Use [twine](https://github.com/pypa/twine) as described by the [PyPA](http://python-packaging-user-guide.readthedocs.org/en/latest/distributing/#upload-your-distributions).
 
 The package is now installable with ``pip install pvlib`` Test it!
 
