@@ -2,16 +2,18 @@ This wiki has notes on how to release new versions of pvlib-python.
 
 Finalize version
 ----------------
-1. Remove ``dev`` from the version name.
-2. Update release date on the what's new page.
+1. Update release date on the what's new page.
+2. Create a git tag (e.g. ``git tag v0.3.1``) and push it (``git push --tags``)
 
 Upload to PyPI
 --------------
 From the root pvlib-python directory:
 
-1. Use [twine](https://github.com/pypa/twine) as described by the [PyPA](http://python-packaging-user-guide.readthedocs.org/en/latest/distributing/#upload-your-distributions).
+1. Build a source distribution ``python setup.py sdist``
+2. Build wheels ``python setup.py bdist_wheel --universal``
+2. Upload to PyPI ``twine upload dist/*`` [as described by the PyPA](http://python-packaging-user-guide.readthedocs.org/en/latest/distributing/#upload-your-distributions).
 
-The package is now installable with ``pip install pvlib`` Test it!
+The package is now installable with ``pip install pvlib``. Test it!
 
 Upload to Anaconda.org
 ----------------------
@@ -24,18 +26,17 @@ The package is now installable with ``conda install -c http://conda.anaconda.org
 
 Test it:
 
-1. ``conda create -n pvlib030test python=2.7 pvlib -c pvlib``
-2. ``source activate pvlib030test``
+1. ``conda create -n pvlibreltest python=2.7 pvlib -c pvlib``
+2. ``source activate pvlibreltest``
 2. ``python -c 'import pvlib'``
 2. ``source activate root``
-2. ``conda env remove -n pvlib030test``
-2. ``conda create -n pvlib030test python=3.5 pvlib -c pvlib``
-2. ``source activate pvlib030test``
+2. ``conda env remove -n pvlibreltest``
+2. ``conda create -n pvlibreltest python=3.5 pvlib -c pvlib``
+2. ``source activate pvlibreltest``
 2. ``python -c 'import pvlib'``
 
 Then test it on another kind of operating system.
 
 Start new version
 -----------------
-2. Update Zenodo badge.
-2. Add ``dev`` to the version name.
+1. Update Zenodo badge.
