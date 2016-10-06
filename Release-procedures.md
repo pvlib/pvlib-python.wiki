@@ -18,8 +18,8 @@ The package is now installable with ``pip install pvlib``. Test it!
 Upload to Anaconda.org
 ----------------------
 1. In a non-pvlib directory, ``conda skeleton pypi pvlib``
-2. Build the package for your system type for multiple Python versions: ``conda build --py 2.7 --py 3.4 --py 3.5 pvlib/``
-2. Convert the build to other system types (for all Python versions) with something similar to: ``conda convert --platform all /Users/holmgren/anaconda/conda-bld/osx-64/pvlib-0.1.0-py* --output-dir outputdir/``
+2. Build the package for your system type for multiple Python versions. Depending on the state of the disaster that is conda-build, try ``conda build --py 2.7 --py 3.4 --py 3.5 pvlib/`` or ``conda-build-all pvlib --matrix-condition "python >2.6"``
+2. Convert the build to other system types (for all Python versions) with something like: ``conda convert --platform all /Users/holmgren/anaconda/conda-bld/osx-64/pvlib-0.1.0-py* --output-dir outputdir/`` (change the pvlib version)
 2. Upload to Anaconda.org: ``binstar upload -u pvlib outputdir/*/*.bz2 --interactive``
 
 The package is now installable with ``conda install -c http://conda.anaconda.org/pvlib pvlib``
