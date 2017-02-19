@@ -3,6 +3,7 @@ This wiki has notes on how to release new versions of pvlib-python.
 Finalize version
 ----------------
 1. Update release date on the what's new page.
+2. Commit the changes and ``git push``
 2. Create a git tag (e.g. ``git tag v0.3.1``) and push it (``git push --tags``)
 
 Upload to PyPI
@@ -18,9 +19,9 @@ The package is now installable with ``pip install pvlib``. Test it!
 Upload to Anaconda.org
 ----------------------
 1. In a non-pvlib directory, ``conda skeleton pypi pvlib``
-2. Build the package for your system type for multiple Python versions. Depending on the state of the disaster that is conda-build, try ``conda build --py 2.7 --py 3.4 --py 3.5 pvlib/`` or ``conda-build-all pvlib --matrix-condition "python >2.6" --matrix-max-n-minor-versions=3``
-2. Convert the build to other system types (for all Python versions) with something like: ``conda convert --platform all /Users/holmgren/anaconda/conda-bld/osx-64/pvlib-0.1.0-py* --output-dir outputdir/`` (change the pvlib version)
-2. Upload to Anaconda.org: ``binstar upload -u pvlib outputdir/*/*.bz2 --interactive``
+2. Build the package for your system type for multiple Python versions. Depending on the state of the disaster that is conda-build, try ``conda build --py 2.7 --py 3.4 --py 3.5 --py 3.6 pvlib/`` or ``conda-build-all pvlib --matrix-condition "python >2.6" --matrix-max-n-minor-versions=3`` (As of 2015-02-18, ``conda build`` does not work with multiple versions, and ``conda-build-all`` requires ``conda 4.2.*``)
+2. Convert the build to other system types (for all Python versions) with something like: ``conda convert --platform all /Users/holmgren/miniconda3/conda-bld/osx-64/pvlib-0.4.4-py* --output-dir outputdir/`` (change the pvlib version)
+2. Upload to Anaconda.org: ``binstar upload -u pvlib outputdir/*/*.bz2``
 
 The package is now installable with ``conda install -c http://conda.anaconda.org/pvlib pvlib``
 
