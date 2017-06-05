@@ -38,6 +38,16 @@ Test it:
 
 Then test it on another kind of operating system.
 
+Update conda-forge packages
+---------------------------
+
+1. Fork the [pvlib-python-feedstock](https://github.com/conda-forge/pvlib-python-feedstock).
+2. Update the ``recipe/meta.yaml`` file with the new version and the md5 hash of the .tar.gz file.
+2. Make a pull request with the update.
+2. Merge the pull request (assuming the tests pass). 
+
+If the tests don't pass, you probably need to rerender the feedstock with the latest version of conda-smithy.
+
 Start new version
 -----------------
 1. Update Zenodo badge.
