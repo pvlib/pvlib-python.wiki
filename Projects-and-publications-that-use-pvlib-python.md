@@ -1,5 +1,5 @@
 Please add a link and a brief description for projects or publications that use pvlib-python. We keep the list in reverse chronological order.
-* Evaluation of statistical learning configurations for gridded solar irradiance forecasting. D. Gagne et al., Solar Energy, *157*, 383-393 (2017). doi: [10.1016/j.solener.2017.04.031]
+* Evaluation of statistical learning configurations for gridded solar irradiance forecasting. D. Gagne et al., Solar Energy, *157*, 383-393 (2017). doi: [10.1016/j.solener.2017.04.031](http://dx.doi.org/10.1016/j.solener.2017.04.031)
 * Optimal interpolation of satellite and ground data for irradiance nowcasting at city scales. A. Lorenzo et. al. Solar Energy, *144*, 466 (2017). doi: [10.1016/j.solener.2017.01.038](http://dx.doi.org/10.1016/j.solener.2017.01.038)
 * An Open Source Solar Power Forecasting Tool Using PVLIB Python. W. Holmgren et. al. American Meteorological Society Conference. January, 2017. [pdf](
 https://forecasting.energy.arizona.edu/media/posters/Holmgren_AMS2017_pvlibfx.pdf)
