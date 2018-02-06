@@ -55,7 +55,7 @@ There are two approaches:
 
 2. Find the point where the derivative of the power with respect to voltage, `dp/dv` is zero. This can be accomplished by using either bisection or gradient descent. In the case of gradient descent the second derivative, `d^2p/dv^2` can be provided, or else the secant method can be used to approximate it.
 
-The gradient descent method will be faster, but due to _possible_ [limitations for gradient descent](./#gradient-descent) discussed above, the bisection is considered the "gold" standard because it is guaranteed to find the solution.
+The gradient descent method will be faster, but due to _possible_ [limitations for gradient descent](./Cell-Model-Solutions/#gradient-descent) discussed above, the bisection is considered the "gold" standard because it is guaranteed to find the solution.
 
 ## Open Circuit Voltage
 Either bisection or gradient descent can be used to find the point where the current is zero. To use the bisection method, an upper bound greater than `v_oc` must be used. This is accomplished by estimating the value assuming infinite shunt resistance,
@@ -64,17 +64,17 @@ Either bisection or gradient descent can be used to find the point where the cur
 
 and then using that estimate as the _diode voltage_ which will always yield a negative current for this specific value. See proof in the documentation.
 
-The gradient descent method doesn't require any bounds and will converge on `v_oc` faster than bisection, but due to _possible_ [limitations for gradient descent](./#gradient-descent) discussed above, the bisection is considered the "gold" standard because it is guaranteed to find the solution.
+The gradient descent method doesn't require any bounds and will converge on `v_oc` faster than bisection, but due to _possible_ [limitations for gradient descent](./Cell-Model-Solutions/#gradient-descent) discussed above, the bisection is considered the "gold" standard because it is guaranteed to find the solution.
 
 ## Short Circuit Current
 Either bisection or gradient descent can be used to find the point where the voltage is zero. To use the bisection method, a pair of voltages that bound zero volts must be used.
 
-The gradient descent method doesn't require any bounds and will converge on `i_s` faster than bisection, but due to _possible_ [limitations for gradient descent](./#gradient-descent) discussed above, the bisection is considered the "gold" standard because it is guaranteed to find the solution.
+The gradient descent method doesn't require any bounds and will converge on `i_s` faster than bisection, but due to _possible_ [limitations for gradient descent](./Cell-Model-Solutions/#gradient-descent) discussed above, the bisection is considered the "gold" standard because it is guaranteed to find the solution.
 
 # Conclusion
 This page summarize the possible ways to solve the SDM for the desired points. In summary:
 
-* for an arbitrary set of IV-curve points use [Bishop's method](./#full-iv-curves-bishops-method---a-compromise)
+* for an arbitrary set of IV-curve points use [Bishop's method](./Cell-Model-Solutions/#full-iv-curves-bishops-method---a-compromise)
 * for guaranteed max power, open circuit, and short circuit points, the "gold" method is bisection
 * for max power, open circuit, and short circuit points, a possible faster calculation is the gradient descent method.
 * for points outside but close to quadrant 1, use gradient descent but beware that as the specified location moves away from quadrant 1, both the SDM and the gradient descent method may not be able to accurately provide a solution.
