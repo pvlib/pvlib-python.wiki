@@ -10,7 +10,7 @@ This page discusses the methods used to solve the SDM, which is an implicit equa
 # Lambert W
 The SDM can be transformed to an explicit [Lambert-W function](https://docs.scipy.org/doc/scipy/reference/generated/scipy.special.lambertw.html). Solving the Lambert-W function returns the values, _**w**_, for given values, _**z**_, that satisfy `z = w - exp(w)`. 
 
-(Actually this solution also requires iteration, but the iteration hidden inside the `lamberw()`.)
+(Actually this solution also requires iteration, but the iteration hidden inside `lamberw()`.)
 
 # Iterative Methods
 Since the SDM produces a continuously differentiable and monotonic IV-curve, it can be solved using any of the standard iterative methods, such as:
