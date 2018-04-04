@@ -26,7 +26,7 @@ This method is considered the gold standard because it is a bounded search metho
 The most common example of a gradient descent is the Newton-Raphson method, which method uses the slope of the curve at an arbitrary initial location to predict where the curve will cross the x-axis. This distance from the initial location to get to the predicted zero is called the "Newton step" and is typically used as one of the convergence criteria. The Newton method converges more rapidly than bisection and is not bounded, but it has some limitations.
 
 * It can't possibly predict where the curve crosses the x-axis if the derivative returns a slope of zero!
-* If the curve has discontinuities, or is characterized by both relative flat and steep sections, then, given a poor initial starting point, the Newton step my "shoot" over the true zero into a "fake valley" with no zero.
+* If the curve has discontinuities, or is characterized by both relative flat and steep sections, then, given a poor initial starting point, the Newton step may "shoot" over the true zero into a "fake valley" with no zero.
 
 There are methods to mitigate against these limitations, but they aren't necessary in the case of the SDM because it is smooth and monotonic, and the slope is everywhere greater than the machine precision of IEEE double precision floats, 2e-16.
 
