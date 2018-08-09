@@ -14,14 +14,13 @@ The SDM can be transformed to an explicit [Lambert W-function](https://docs.scip
 Since the SDM produces a continuously differentiable and monotonic IV-curve, it can be solved using any of the standard iterative root-finding algorithms, such as:
 
 * Newton-Raphson or Secant
-* bracketed bisection like Brent or Golden Section methods
-* any combination of the above including quadratic extrapolation, trust-region, etc.
+* bracketed bisection methods like Brent or Golden Section methods
 
 ## Bisection
-This method is considered the gold standard because it is a bounded search method. Applying this to the SDM is very straight-forward and guaranteed to converge on a solution. Also the bisection method by itself does not required derivatives. For zero searching it require the function to be monotonic, but for minimum searching it does not have to be monotonic.
+This method is considered safer because it is a bounded or bracketed search method. Applying this to the SDM is very straight-forward and guaranteed to converge on a solution because in PVLIB an IV curve is always monotonic and the power-voltage curve is always convex - there is only one maximum. This is because in PVLIB the entire PV system is treated as a single cell modeled by the SDM, but in a real PV system, combining many different cells, modules, and strings, possibly with shading may yield a power curve that is not convex and an IV curve that is not monotonic. The bisection method does not require derivatives, but zero searching it requires the function to be monotonic, and bracketed by bounds greater than and less than zero, _e.g._: `[low_bound, high_bound]` such that `low_bound < 0 < high_bound`.
 
-## Gradient Search
-The most common example of a gradient search is the Newton-Raphson method, which method uses the slope of the curve at an arbitrary initial location to predict where the curve will cross the x-axis. This distance from the initial location to get to the predicted zero is called the "Newton step" and is typically used as one of the convergence criteria. The Newton method converges more rapidly than bisection and is not bounded, but it has some limitations.
+## Newton-Raphson
+The most common example of a root-finding algorithm is the Newton-Raphson method, which method uses the slope of the curve at an arbitrary initial location to predict where the curve will cross the x-axis. This distance from the initial location to get to the predicted zero is called the "Newton step" and is typically used as one of the convergence criteria. The Newton method converges more rapidly than bisection and is not bounded, but it has some limitations.
 
 * It can't possibly predict where the curve crosses the x-axis if the derivative returns a slope of zero!
 * If the curve has discontinuities, or is characterized by both relative flat and steep sections, then, given a poor initial starting point, the Newton step may "shoot" over the true zero into a "fake valley" with no zero.
@@ -53,28 +52,28 @@ There are two approaches:
 
 1. Find the point where the product of cell current and voltage are the maximum. This can be accomplished using a bisection method to find the largest value assuming the there is only one maximum and the curve is monotonic on both sides of the maximum. [This is how NREL-SAM finds the max power point](https://github.com/NREL/ssc/blob/1a04aba/shared/lib_pvmodel.cpp#L375-L399). Sidenote, typically the search algorithm finds the minimum, which is accomplished by taking the negative of the cell power.
 
-2. Find the point where the derivative of the power with respect to voltage, `dp/dv` is zero. This can be accomplished by using either bisection or gradient search. In the case of gradient search the second derivative, `d^2p/dv^2` can be provided, or else the secant method can be used to approximate it.
+2. Find the point where the derivative of the power with respect to voltage, `dp/dv` is zero. This can be accomplished by using either bisection or Newton-Raphson. In the case of Newton-Raphson the second derivative, `d^2p/dv^2` can be provided, or else the secant method can be used to approximate it.
 
-The gradient search method will be faster, but due to _possible_ [limitations for gradient search](#gradient-search) discussed above, the bisection is considered the "gold" standard because it is guaranteed to find the solution.
+The Newton-Raphson method will be faster, but due to _possible_ [limitations for Newton-Raphson](#newton-raphson) discussed above, the bisection is considered the "gold" standard because it is guaranteed to find the solution.
 
 ## Open Circuit Voltage
-Either bisection or gradient search can be used to find the point where the current is zero. To use the bisection method, an upper bound greater than `v_oc` must be used. This is accomplished by estimating the value assuming infinite shunt resistance,
+Either bisection or Newton-Raphson can be used to find the point where the current is zero. To use the bisection method, an upper bound greater than `v_oc` must be used. This is accomplished by estimating the value assuming infinite shunt resistance,
 
     v_oc_estimate = n * n_s * v_th * log(i_l / i_o + 1.0)
 
 and then using that estimate as the _diode voltage_ which will always yield a negative current for this specific value. See proof in the documentation.
 
-The gradient search method doesn't require any bounds and will converge on `v_oc` faster than bisection, but due to _possible_ [limitations for gradient search](#gradient-search) discussed above, the bisection is considered the "gold" standard because it is guaranteed to find the solution.
+The Newton-Raphson method doesn't require any bounds and will converge on `v_oc` faster than bisection, but due to _possible_ [limitations for Newton-Raphson](#newton-raphson) discussed above, the bisection is considered the "gold" standard because it is guaranteed to find the solution.
 
 ## Short Circuit Current
-Either bisection or gradient search can be used to find the point where the voltage is zero. To use the bisection method, a pair of voltages that bound zero volts must be used.
+Either bisection or Newton-Raphson can be used to find the point where the voltage is zero. To use the bisection method, a pair of voltages that bound zero volts must be used.
 
-The gradient search method doesn't require any bounds and will converge on `i_s` faster than bisection, but due to _possible_ [limitations for gradient search](#gradient-search) discussed above, the bisection is considered the "gold" standard because it is guaranteed to find the solution.
+The Newton-Raphson method doesn't require any bounds and will converge on `i_s` faster than bisection, but due to _possible_ [limitations for Newton-Raphson](#newton-raphson) discussed above, the bisection is considered the "gold" standard because it is guaranteed to find the solution.
 
 # Conclusion
 This page summarize the possible ways to solve the SDM for the desired points. In summary:
 
 * for an arbitrary set of IV-curve points use [Bishop's method](#full-iv-curves-bishops-method---a-compromise)
 * for guaranteed max power, open circuit, and short circuit points, the "gold" method is bisection
-* for max power, open circuit, and short circuit points, a possible faster calculation is the gradient search method.
-* for points outside but close to quadrant 1, use gradient search but beware that as the specified location moves away from quadrant 1, both the SDM and the gradient search method may not be able to accurately provide a solution.
+* for max power, open circuit, and short circuit points, a possible faster calculation is the Newton-Raphson method.
+* for points outside but close to quadrant 1, use Newton-Raphson but beware that as the specified location moves away from quadrant 1, both the SDM and the Newton-Raphson method may not be able to accurately provide a solution.
