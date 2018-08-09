@@ -8,9 +8,7 @@ PVLIB-Python solves for cell voltage and current using a single-diode model (SDM
 This page discusses the methods used to solve the SDM, which is an implicit equation and typically requires an iterative method.
 
 # Lambert W
-The SDM can be transformed to an explicit [Lambert-W function](https://docs.scipy.org/doc/scipy/reference/generated/scipy.special.lambertw.html). Solving the Lambert-W function returns the values, _**w**_, for given values, _**z**_, that satisfy `z = w * exp(w)`. 
-
-(Actually this solution also requires iteration, but the iteration hidden inside `lamberw()`.)
+The SDM can be transformed to an explicit [Lambert W-function](https://docs.scipy.org/doc/scipy/reference/generated/scipy.special.lambertw.html). Solving the Lambert W-function returns the values, _**w**_, for given values, _**z**_, that satisfy `z = w * exp(w)`. Actually this solution also requires iteration, and [the Lambert W-function is frequently solved using Newton's method](https://en.wikipedia.org/wiki/Lambert_W_function#Numerical_evaluation).
 
 # Iterative Methods
 Since the SDM produces a continuously differentiable and monotonic IV-curve, it can be solved using any of the standard iterative root-finding algorithms, such as:
