@@ -1,4 +1,8 @@
-PVLIB-Python solves for cell voltage and current using a single-diode model (SDM), _a.k.a._ "DeSoto" or "5-parameter", in [`pvlib.pvsystem.singlediode`](../blob/v0.5.1/pvlib/pvsystem.py#L1575), [`pvlib.pvsystem.i_from_v`](../blob/v0.5.1/pvlib/pvsystem.py#L1957), and [`pvlib.pvsystem.v_from_i`](../blob/v0.5.1/pvlib/pvsystem.py#L1819). These methods allow a user to find the following IV-curve points at any temperature and irradiance combination:
+PVLIB-Python solves for cell voltage and current using a single-diode model (SDM), which is an electrical analog of a solar cell depicted in the following figure from [the PVPMC website by Sandia National Laboratories](https://pvpmc.sandia.gov/modeling-steps/2-dc-module-iv/diode-equivalent-circuit-models/):
+
+![single diode schematic](https://pvpmc.sandia.gov/wp-content/uploads/2012/04/Single-Diode-EC2.png)
+
+The methods in [`pvlib.pvsystem.singlediode`](../blob/v0.5.1/pvlib/pvsystem.py#L1575), [`pvlib.pvsystem.i_from_v`](../blob/v0.5.1/pvlib/pvsystem.py#L1957), and [`pvlib.pvsystem.v_from_i`](../blob/v0.5.1/pvlib/pvsystem.py#L1819), allow a user to find the following IV-curve points at any temperature and irradiance combination:
 
 * max power point current, `i_mp`, and voltage, `v_mp`, 
 * open circuit voltage, `v_oc`
