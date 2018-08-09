@@ -9,9 +9,10 @@ Issues and pull requests can be prefixed to help maintainers and contributors id
 |WIP   |work in progress, not ready, do not merge, ...|
 |BUG   |bug, issue, ticket, problem, ...|
 |DOC   |Documentation, tutorials, examples, ...|
-|MNT   |maintenance, clean up, requirements, setup  ...|
+|MAINT |maintenance, clean up, requirements, setup  ...|
 |TST   |testing, unit-testing, end-to-end, ...|
 |BLD   |build, CI, deployment, requirements, ...|
+|DEPR  |deprecation, new feature, futures, ...|
 
 There may be some overlap with prefixes, like `BLD` and `MNT`. Prefixes can be chained together. For example:
 
