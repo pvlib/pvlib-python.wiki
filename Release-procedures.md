@@ -1,5 +1,13 @@
 This wiki has notes on how to release new versions of pvlib-python.
 
+Release candidate
+-----------------
+The pvlib test suite contains a decorator that will cause tests to fail if deprecated features are not removed past a specified version. 
+1. Make a release candidate tag (e.g. ``git tag v0.6.0rc1``)
+2. Run the test suite. Remove any features that correspond to tests that failed due to pvlibDeprecationWarnings. Repeat process with a new tag.
+2. Optional: push the release candidate tag to GitHub
+2. Optional: upload the release candidate to PyPI.
+
 Finalize version
 ----------------
 1. Update release date on the what's new page.
