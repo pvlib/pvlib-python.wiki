@@ -5,17 +5,21 @@ Release candidate
 The pvlib test suite contains a decorator that will cause tests to fail if deprecated features are not removed past a specified version. 
 1. Make a release candidate tag (e.g. ``git tag v0.6.0rc1``)
 2. Run the test suite. Remove any features that correspond to tests that failed due to pvlibDeprecationWarnings. Repeat process with a new tag.
-2. Optional: push the release candidate tag to GitHub
-2. Optional: upload the release candidate to PyPI.
+2. Push the release candidate tag to GitHub. TravisCI will upload to PyPI
 
 Finalize version
 ----------------
 1. Update release date on the what's new page.
-2. Commit the changes and ``git push``
-2. Create a git tag (e.g. ``git tag v0.3.1``) and push it (``git push --tags``)
+2. Commit the changes
+2. Push changes to pvlib/pvlib-python with e.g. ``git push upstream``
+2. Create a git tag (e.g. ``git tag v0.3.1``)
+2. Push the tag (``git push upstream --tags``)
 
-Upload to PyPI
---------------
+
+Manual Upload to PyPI
+---------------------
+As of September 2018, TravisCI is configured to automatically push tagged commits to PyPI. So, manual upload should not usually be necessary for pvlib releases. But if you need to...
+
 From the root pvlib-python directory:
 
 1. Build a source distribution ``python setup.py sdist``
@@ -24,27 +28,32 @@ From the root pvlib-python directory:
 
 The package is now installable with ``pip install pvlib``. Test it!
 
+
 Upload to Anaconda.org
 ----------------------
-1. In a non-pvlib directory, ``conda skeleton pypi pvlib``
-2. Build the package for your system type for multiple Python versions. Depending on the state of the disaster that is conda-build, try ``conda build --py 2.7 --py 3.4 --py 3.5 --py 3.6 pvlib/`` or ``conda-build-all pvlib --matrix-condition "python >2.6" --matrix-max-n-minor-versions=3`` (As of 2015-02-18, ``conda build`` does not work with multiple versions, and ``conda-build-all`` requires ``conda 4.2.*``)
-2. Convert the build to other system types (for all Python versions) with something like: ``conda convert --platform all /Users/holmgren/miniconda3/conda-bld/osx-64/pvlib-0.4.4-py* --output-dir outputdir/`` (change the pvlib version)
-2. Upload to Anaconda.org: ``binstar upload -u pvlib outputdir/*/*.bz2`` (double check that all platforms are in ``outputdir``. you may need to do a second upload similar to ``binstar upload -u pvlib ~/miniconda3/conda-bld/osx-64/pvlib-0.5*.bz2``)
+1. In a non-pvlib directory, ``conda skeleton pypi pvlib``.
+2. Add the following packages to ``pvlib/meta.yaml`` under both ``host`` and ``run``:     
+    - scipy
+    - pytables
+    - numba
+    - ephem
+2. Build the package for the "noarch" system type (compatible with Linux, Mac, and Windows) and for multiple Python versions. ``conda build --py 2.7 --py 3.4 --py 3.5 --py 3.6 --py 3.7 pvlib/``
+2. Upload to Anaconda.org: ``binstar upload -u pvlib ~/miniconda3/conda-bld/noarch/pvlib-0.6.0a2-py_0.tar.bz2``
 
-The package is now installable with ``conda install -c http://conda.anaconda.org/pvlib pvlib``
+The package is now installable with ``conda install -c pvlib pvlib``
 
 Test it:
 
 1. ``conda create -n pvlibreltest python=2.7 pvlib -c pvlib``
-2. ``source activate pvlibreltest``
+2. ``conda activate pvlibreltest``
 2. ``python -c 'import pvlib'``
-2. ``source activate root``
+2. ``conda activate root``
 2. ``conda env remove -n pvlibreltest``
 2. ``conda create -n pvlibreltest python=3.5 pvlib -c pvlib``
-2. ``source activate pvlibreltest``
+2. ``conda activate pvlibreltest``
 2. ``python -c 'import pvlib'``
 
-Then test it on another kind of operating system.
+Then test it on another kind of operating system, if possible.
 
 Update conda-forge packages
 ---------------------------
