@@ -1,4 +1,6 @@
-This wiki has notes on how to release new versions of pvlib-python. It assumes that the git remote `pvlib` points to `pvlib/pvlib-python`: 
+This wiki has notes on how to release new versions of pvlib-python. 
+
+It assumes that the git remote `pvlib` points to `pvlib/pvlib-python`: 
 
 `git remote add pvlib git@github.com:pvlib/pvlib-python.git`
 
@@ -12,8 +14,8 @@ If the last step fails you need to `git checkout -b dirtymaster; git checkout ma
 
 Alternatively, one can use the GitHub Releases interface to accomplish some of the `git tag`/`git push` steps.
 
-Pre-releases
-------------
+## Pre-releases
+
 The pvlib test suite contains a decorator that will cause tests to fail if deprecated features are not removed past a specified version. 
 1. Bring your clone up to date with the `pvlib` remote (see above)
 2. Make an alpha, beta, or release candidate tag (e.g. ``git tag v0.6.0-alpha`` or ``git tag v0.6.0-rc.1``). See [semver.org](https://semver.org/)
@@ -21,21 +23,32 @@ The pvlib test suite contains a decorator that will cause tests to fail if depre
 2. If necessary, remove any features that correspond to tests that failed due to `pvlibDeprecationWarnings` through the standard pull request process. Repeat the full pre-release procedure with a new tag. No big deal to make multiple pre-releases.
 
 
-Final release
--------------
+## Final release
+
 1. Finalize the whatsnew file using the standard pull request process:
      - Add/edit release date
      - Add names/usernames of anyone that is missing from the Contributors list. Be sure to include people that created issues or commented on issues/pull-requests.
      - Clean up common rst mistakes such as line wraps that are not indented and apostrophes (') instead of back-ticks (`).
-2. Bring your clone up to date with the `pvlib` remote (see above)
-2. Create a git tag: `git tag v0.3.1`
-2. Push the tag: `git push pvlib [the-tag-name]`
 
-TravisCI will build the package and push it to PyPI. The new version is now installable with ``pip install pvlib``. Test it!
+Choose one of the options below for making the release.
+
+### From GitHub
+
+1. Make the GitHub release using the [releases page](https://github.com/pvlib/pvlib-python/releases). The tag should be e.g. `v0.6.0`. The title is the version name. The description can be a link to the version-specific whats new section on readthedocs e.g. [v0.5.2](https://pvlib-python.readthedocs.io/en/latest/whatsnew.html#v0-5-2-may-13-2018). TravisCI will build the package and push it to PyPI. 
+
+### From your clone
+
+1. Bring your clone up to date with the `pvlib` remote (see above)
+2. Create a git tag: `git tag v0.6.0`
+2. Push the tag: `git push pvlib [the-tag-name]` TravisCI will build the package and push it to PyPI. 
+2. Make the GitHub release using the [releases page](https://github.com/pvlib/pvlib-python/releases). The tag must be the same as was previously pushed. The title is the version name. The description can be a link to the version-specific whats new section on readthedocs e.g. [v0.5.2](https://pvlib-python.readthedocs.io/en/latest/whatsnew.html#v0-5-2-may-13-2018)
 
 
-Manual Upload to PyPI
----------------------
+After the TravisCI build finished, the new version will be installable with ``pip install pvlib``. Test it!
+
+
+## Manual Upload to PyPI
+
 As of September 2018, TravisCI is configured to automatically push tagged commits to PyPI. So, manual upload should not usually be necessary for pvlib releases. But if you need to...
 
 From the root pvlib-python directory:
@@ -49,8 +62,8 @@ From the root pvlib-python directory:
 The package is now installable with ``pip install pvlib``. Test it!
 
 
-Upload to Anaconda.org
-----------------------
+## Upload to Anaconda.org
+
 1. In a non-pvlib directory, ``conda skeleton pypi pvlib``.
 2. Add the following packages to ``pvlib/meta.yaml`` under both ``host`` and ``run``:     
     - scipy
@@ -76,8 +89,7 @@ Test it:
 Then test it on another kind of operating system, if possible.
 
 
-Update conda-forge packages
----------------------------
+## Update conda-forge packages
 
 1. Fork the [pvlib-python-feedstock](https://github.com/conda-forge/pvlib-python-feedstock).
 2. Update the ``recipe/meta.yaml`` file with the new version and the md5 hash of the .tar.gz file.
@@ -88,6 +100,7 @@ Update conda-forge packages
 It often takes hours for conda-forge to build the new package. Eventually you can test it using the same procedure outlined above, but change the package name to `pvlib-python` and the channel name to `conda-forge`: `conda create -n pvlibreltest python=2.7 pvlib-python -c conda-forge`
 
 
-Start new version
------------------
+## Start new version
+
 1. Update Zenodo badge.
+2. Make a new whats new page.
