@@ -40,7 +40,9 @@ As of September 2018, TravisCI is configured to automatically push tagged commit
 
 From the root pvlib-python directory:
 
-1. Build a source distribution ``python setup.py sdist``
+1. Bring your clone up to date with the `pvlib` remote (see above)
+2. Ensure that your working directory is clean. Make a fresh clone or remove any added files. Carefully run [`git clean`](https://git-scm.com/docs/git-clean) if necessary.
+2. Build a source distribution ``python setup.py sdist``
 2. Build wheels ``python setup.py bdist_wheel --universal``
 2. Upload to PyPI ``twine upload dist/*`` [as described by the PyPA](http://python-packaging-user-guide.readthedocs.org/en/latest/distributing/#upload-your-distributions).
 
