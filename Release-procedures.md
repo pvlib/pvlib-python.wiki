@@ -100,6 +100,11 @@ Then test it on another kind of operating system, if possible.
 It often takes hours for conda-forge to build the new package. Eventually you can test it using the same procedure outlined above, but change the package name to `pvlib-python` and the channel name to `conda-forge`: `conda create -n pvlibreltest python=2.7 pvlib-python -c conda-forge`
 
 
+## Publicize release
+
+Send an announcement to the [pvlib-python google group](https://groups.google.com/forum/#!forum/pvlib-python).
+
+
 ## Start new version
 
 1. Update Zenodo badge.
