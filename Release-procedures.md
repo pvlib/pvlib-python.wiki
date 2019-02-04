@@ -104,8 +104,9 @@ It often takes hours for conda-forge to build the new package. Eventually you ca
 
 Send an announcement to the [pvlib-python google group](https://groups.google.com/forum/#!forum/pvlib-python).
 
+## Update Zenodo badge
+1. Edit DOI in README.md to display the Zenodo identifier for the release. The identifier is found at zenodo.org, search for pvlib.
 
 ## Start new version
 
-1. Update Zenodo badge.
-2. Make a new whats new page.
+1. Make a new whatsnew file for the next version.
