@@ -109,4 +109,4 @@ Send an announcement to the [pvlib-python google group](https://groups.google.co
 
 ## Start new version
 
-1. Make a new whatsnew file for the next version.
+1. Make a whatsnew file for the next version.
