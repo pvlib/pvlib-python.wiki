@@ -19,8 +19,14 @@ Alternatively, one can use the GitHub Releases interface to accomplish some of t
 The pvlib test suite contains a decorator that will cause tests to fail if deprecated features are not removed past a specified version. 
 1. Bring your clone up to date with the `pvlib` remote (see above)
 2. Make an alpha, beta, or release candidate tag (e.g. ``git tag v0.6.0-alpha`` or ``git tag v0.6.0-rc.1``). See [semver.org](https://semver.org/)
-2. Push the tag to GitHub: `git push pvlib [the-tag-name]` This will trigger TravisCI to run the test suite on the tagged commit and deploy the package to PyPI as a prerelease (installable with ``pip install pvlib --pre``).
+2. Push the tag to GitHub: `git push pvlib [the-tag-name]` This will trigger TravisCI to run the test suite on the tagged commit and deploy the package to PyPI as a prerelease.
 2. If necessary, remove any features that correspond to tests that failed due to `pvlibDeprecationWarnings` through the standard pull request process. Repeat the full pre-release procedure with a new tag. No big deal to make multiple pre-releases.
+2. Test it:
+
+   2. ``conda create -n pvlibreltest python=3.7``
+   2. ``conda activate pvlibreltest``
+   2. ``pip install pvlib --pre``
+   2. ``python -c 'import pvlib'``
 
 
 ## Final release
