@@ -70,14 +70,16 @@ The package is now installable with ``pip install pvlib``. Test it!
 
 ## Upload to Anaconda.org
 
+1. Activate the base conda environment ``conda activate base``.
 1. In a non-pvlib directory, ``conda skeleton pypi pvlib``.
 2. Add the following packages to ``pvlib/meta.yaml`` under both ``host`` and ``run``:     
     - scipy
     - pytables
     - numba
     - ephem
+2. Add ``noarch: python`` to the ``build`` section.
 2. Build the package for the "noarch" system type (compatible with Linux, Mac, and Windows) and for multiple Python versions. ``conda build --py 2.7 --py 3.4 --py 3.5 --py 3.6 --py 3.7 pvlib/``
-2. Upload to Anaconda.org: ``binstar upload -u pvlib ~/miniconda3/conda-bld/noarch/pvlib-0.6.0a2-py_0.tar.bz2``
+2. Upload to Anaconda.org: ``anaconda upload -u pvlib ~/miniconda3/conda-bld/noarch/pvlib-0.6.0a2-py_0.tar.bz2``
 
 The package is now installable with ``conda install -c pvlib pvlib``
 
