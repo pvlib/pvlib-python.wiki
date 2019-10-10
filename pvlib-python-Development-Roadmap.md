@@ -13,8 +13,9 @@ Why has pvlib python been successful? We believe the following aspects contribut
 
 * Supports and is supported by the PVPMC.
 * Provides a flexible set of core functions that implement popular models.
+* Assists with and simplifies PV system modeling by means of PVSystem and ModelChain objects.
 * Follows a well-thought out description of the modeling process (the PVPMC modeling steps diagram).
-* ModelChain assists with and simplifies using a sequence of models and time series calculations.
+* Requires consistent docstrings with emphasis on including references to original publications.
 * Provides data import capabilities (specifically TMY and forecasts) that attract users.
 
 In addition, the pvlib project is actively managed and welcomes submissions, so that users have confidence that issues will be addressed, code will be maintained, and new capabilities can be added.
@@ -23,12 +24,12 @@ In addition, the pvlib project is actively managed and welcomes submissions, so 
 
 What major items is pvlib python missing? What use cases does pvlib python implement in an awkward manner or fail to address?
 
-* pvlib lacks a comprehensive PV system data model. The current data model identifies modules and inverters, and assumes the arrays are homogenous (i.e., same tilt and orientation, all strings are equal). It does not describe electrical topology or physical layout.
+* pvlib lacks a comprehensive PV system data model. The current data model identifies modules and inverters, and assumes the arrays are homogenous (i.e., same tilt and orientation, all strings are equal). It does not describe electrical topology or physical layout. Model parameters for various aspects of a system could be better organized.
 * pvlib lacks a comprehensive set of PV system loss models. For example, there are no options for DC wiring losses, mismatch losses, snow or soiling losses.
 * _Flexible, extensible functions/classes for time series modeling_
 * pvlib documentation is overdue for a thorough revision.
-* pvlib could offer bifacial irradiance and PV system models.
-* The association between steps in the modeling process and functions in pvlib could be clarified and made more consistent.
+* pvlib could provide more options and functions for bifacial PV system modeling, including irradiance models, PV system models, and loss models. Currently, one function is provided that wraps pvfactors, a separate package that calculates rear-surface irradiance.
+* The association between steps in the modeling process and the location and use of functions in pvlib could be clarified and made more consistent. For example, functions in pvlib could be easier to locate if the code is refactored into modules that align with the modeling process steps in the PVPMC diagram.
 
 
 ## Engaging more users
