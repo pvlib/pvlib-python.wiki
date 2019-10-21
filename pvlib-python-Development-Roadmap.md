@@ -26,7 +26,6 @@ What major items is pvlib python missing? What use cases does pvlib python imple
 
 * pvlib lacks a comprehensive PV system data model. The current data model identifies modules and inverters, and assumes the arrays are homogenous (i.e., same tilt and orientation, all strings are equal). It does not describe electrical topology or physical layout. Model parameters for various aspects of a system could be better organized.
 * pvlib lacks a comprehensive set of PV system loss models. For example, there are no options for DC wiring losses, mismatch losses, snow or soiling losses.
-* _Flexible, extensible functions/classes for time series modeling_
 * pvlib documentation is overdue for a thorough revision.
 * pvlib could provide more options and functions for bifacial PV system modeling, including irradiance models, PV system models, and loss models. Currently, one function is provided that wraps pvfactors, a separate package that calculates rear-surface irradiance.
 * The association between steps in the modeling process and the location and use of functions in pvlib could be clarified and made more consistent. For example, functions in pvlib could be easier to locate if the code is refactored into modules that align with the modeling process steps in the PVPMC diagram.
