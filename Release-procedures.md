@@ -106,7 +106,36 @@ It often takes hours for conda-forge to build the new package. Eventually you ca
 
 ## Publicize release
 
-Send an announcement to the [pvlib-python google group](https://groups.google.com/forum/#!forum/pvlib-python).
+* Send an announcement to the [pvlib-python Google group](https://groups.google.com/forum/#!forum/pvlib-python).
+* Notify NumFOCUS and ask them to include in a note in the next newsletter. The latest contact as of 2019-12-19 was Nicole Foster <nicole@numfocus.org> (please update as needed).
+* Optionally send announcements to [NumFOCUS Google group](https://groups.google.com/forum/#!forum/numfocus) and [PyData Google group](https://groups.google.com/forum/#!forum/pydata). The easiest way to update all Google groups at the same time is to send a single email to all 3 simultaneously, as long as you are a member from the same Google account to all 3 groups.
+* Also optionally send an email to the following Python mailing lists: scipy-user@python.org, numpy-discussion@python.org, python-announce-list@python.org after registering for each list. Same as with Google groups, it's easiest to send one email to all 3 lists at the same time.
+* Here's an example email template:
+```email
+Subject: [ANN] pvlib-python <vX.Y.Z>: predicting power for solar energy
+From: Release Manager <my-google-acct@gmail.com>
+To: pvlib-python@googlegroups.com, numfocus@googlegroups.com, pydata@googlegroups.com, \
+    scipy-user@python.org, numpy-discussion@python.org, python-announce-list@python.org
+
+pvlib has a new <major|minor> release, <vX.Y.Z>
+
+Release Notes:  https://pvlib-python.readthedocs.io/en/<vX.Y.Z>/whatsnew.html
+
+PyPI:           https://pypi.org/project/pvlib/
+
+Read the Docs:  https://pvlib-python.readthedocs.io/en/latest/
+
+GitHub:         https://github.com/pvlib/pvlib-python
+
+Highlights:
+   - dropped support for <package>
+   - new <features>
+   - updated <something>
+
+This is a <major|minor> release, so there are a few <breaking API changes|bug fixes>.
+Users are advised to read the release notes before updating.
+```
+
 
 ## Update Zenodo badge
 1. Edit DOI in README.md to display the Zenodo identifier for the release. The identifier is found at zenodo.org, search for pvlib.
