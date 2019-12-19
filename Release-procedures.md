@@ -78,21 +78,16 @@ The package is now installable with ``pip install pvlib``. Test it!
     - numba
     - ephem
 2. Add ``noarch: python`` to the ``build`` section.
-2. Build the package for the "noarch" system type (compatible with Linux, Mac, and Windows) and for multiple Python versions. ``conda build --py 2.7 --py 3.4 --py 3.5 --py 3.6 --py 3.7 pvlib/``
+2. Build the package for the "noarch" system type (compatible with Linux, Mac, and Windows) and for multiple Python versions. ``conda build --py 3.5 --py 3.6 --py 3.7 pvlib/``
 2. Upload to Anaconda.org: ``anaconda upload -u pvlib ~/miniconda3/conda-bld/noarch/pvlib-0.6.0a2-py_0.tar.bz2``
 
 The package is now installable with ``conda install -c pvlib pvlib``
 
 Test it:
 
-1. ``conda create -n pvlibreltest python=2.7 pvlib -c pvlib``
-2. ``conda activate pvlibreltest``
-2. ``python -c 'import pvlib'``
-2. ``conda activate base``
-2. ``conda env remove -n pvlibreltest``
-2. ``conda create -n pvlibreltest python=3.7 pvlib -c pvlib``
-2. ``conda activate pvlibreltest``
-2. ``python -c 'import pvlib'``
+1. ``conda create -n pvlibreltest python=3.7 pvlib -c pvlib``
+1. ``conda activate pvlibreltest``
+1. ``python -c 'import pvlib'``
 
 Then test it on another kind of operating system, if possible.
 
@@ -101,11 +96,12 @@ Then test it on another kind of operating system, if possible.
 
 1. Fork the [pvlib-python-feedstock](https://github.com/conda-forge/pvlib-python-feedstock).
 2. Update the ``recipe/meta.yaml`` file with the new version and the md5 hash of the .tar.gz file.
+2. Double check the version numbers of packages specified in ``recipe/meta.yaml`` E.g. numpy, pandas. Update version numbers if necessary.
 2. Make a pull request with the update.
 2. Complete the check marks on the conda-forge pull request template.
 2. Merge the pull request (assuming the tests pass). 
 
-It often takes hours for conda-forge to build the new package. Eventually you can test it using the same procedure outlined above, but change the package name to `pvlib-python` and the channel name to `conda-forge`: `conda create -n pvlibreltest python=2.7 pvlib-python -c conda-forge`
+It often takes hours for conda-forge to build the new package. Eventually you can test it using the same procedure outlined above, but change the package name to `pvlib-python` and the channel name to `conda-forge`: `conda create -n pvlibreltest python=3.7 pvlib-python -c conda-forge`
 
 
 ## Publicize release
