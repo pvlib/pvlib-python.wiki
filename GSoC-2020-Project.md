@@ -22,11 +22,11 @@ from official guidelines:
 
 **Expected Outcome**s: The primary outcome is a set of iPython notebooks. A secondary outcome is to identify how pvlib-python can be improved for usability and flexibility.
 
-**Skills Required / Preferred**: iPython (required), experience with solar power modeling (desired but not required)
+**Skills Required / Preferred**: iPython (required), experience with solar power modeling (preferred but not required)
 
 **Mentors**: Cliff Hansen, Mark Mikofski, Will Holmgren
 
-Difficulty: Medium
+**Difficulty**: Medium
 
 
 
