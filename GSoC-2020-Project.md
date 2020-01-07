@@ -35,5 +35,5 @@ from official guidelines:
 _past projects (matplotlib) have observed that each student may need have 2-3 mentors._
 
 1. Will Holmgren
-2. Cliff Hansend
+2. Cliff Hansen
 3. Mark Mikofski
