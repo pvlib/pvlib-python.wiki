@@ -47,7 +47,7 @@ The `pvlib.iotools` package provides convenient access to weather file formats a
 - [x] [EU PVGIS](https://re.jrc.ec.europa.eu/)
 - [ ] SoDa Pro offers EU Copernicus/ECMWF CAMS/MCCLEAR, NASA MERRA2 & SSE, and even MeteoNorm
   * [ ] [SoDa-Pro CAMS](http://www.soda-pro.com/help/cams-services/cams-radiation-service/automatic-access#xml)
-  * [ ] [SoDa-Pro MACCLEAR](http://www.soda-pro.com/help/cams-services/cams-mcclear-service/automatic-access)
+  * [ ] [SoDa-Pro MCCLEAR](http://www.soda-pro.com/help/cams-services/cams-mcclear-service/automatic-access)
   * [ ] [SoDa-Pro MERRA2](http://www.soda-pro.com/help/automatic-access/merra-2)
 - [ ] [World Bank Global Solar Atlas](https://globalsolaratlas.info/map)
 - [x] [DOE Energy Plus](https://energyplus.net/weather)
