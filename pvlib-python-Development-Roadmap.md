@@ -40,6 +40,26 @@ How can pvlib capabilities be more effectively communicated, in order to sustain
 * Regularly survey users to get specific feedback on this roadmap, and update the roadmap at each major release.
 
 
+## weather resources
+The `pvlib.iotools` package provides convenient access to weather file formats and providers. Here's an incomplete list of some of the providers, many of each have already been implemented in `pvlib.iotools` already. Please add more formats and providers as needed.
+
+- [ ] NREL MIDC
+- [x] [EU PVGIS](https://re.jrc.ec.europa.eu/)
+- [ ] SoDa Pro offers EU Copernicus/ECMWF CAMS/MCCLEAR, NASA MERRA2 & SSE, and even MeteoNorm
+  * [ ] [SoDa-Pro CAMS](http://www.soda-pro.com/help/cams-services/cams-radiation-service/automatic-access#xml)
+  * [ ] [SoDa-Pro MACCLEAR](http://www.soda-pro.com/help/cams-services/cams-mcclear-service/automatic-access)
+  * [ ] [SoDa-Pro MERRA2](http://www.soda-pro.com/help/automatic-access/merra-2)
+- [ ] [World Bank Global Solar Atlas](https://globalsolaratlas.info/map)
+- [x] [DOE Energy Plus](https://energyplus.net/weather)
+- [x] [Ladybug](https://www.ladybug.tools/epwmap/)
+- [ ] [Climate one building](http://climate.onebuilding.org/)
+- [x] [NREL PSM3](https://developer.nrel.gov/docs/solar/nsrdb/psm3_data_download/)
+- [ ] [NREL NSRDB](https://rredc.nrel.gov/solar/old_data/nsrdb/1991-2010/)
+  * [x]  [TMY3 (1991-2005)](https://rredc.nrel.gov/solar/old_data/nsrdb/1991-2005/tmy3/)
+  * [ ] Individual site years (1991-2010) data
+  * [x] TMY2 (1961-1990) and individual site years data
+
+
 ## Technical vision for next major releases
 
 ### v0.8
