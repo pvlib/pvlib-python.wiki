@@ -43,7 +43,7 @@ How can pvlib capabilities be more effectively communicated, in order to sustain
 ## weather resources
 The `pvlib.iotools` package provides convenient access to weather file formats and providers. Here's an incomplete list of some of the providers, many of each have already been implemented in `pvlib.iotools` already. Please add more formats and providers as needed.
 
-- [ ] NREL MIDC
+- [x] NREL MIDC
 - [x] [EU PVGIS](https://re.jrc.ec.europa.eu/)
 - [ ] SoDa Pro offers EU Copernicus/ECMWF CAMS/MCCLEAR, NASA MERRA2 & SSE, and even MeteoNorm
   * [ ] [SoDa-Pro CAMS](http://www.soda-pro.com/help/cams-services/cams-radiation-service/automatic-access#xml)
