@@ -1,5 +1,9 @@
 # Placeholder for GSoC 2020 participation under NumFOCUS umbrella
 
+# Introduction
+
+pvlib-python is the world's most popular open-source library for solar power modeling. Come help us improve and extend these capabilities, and learn about solar power in the process!
+
 ## immediate priorities
 
 1. due date for proposals is Feb 5th, target date is mid-January
@@ -16,13 +20,18 @@ from official guidelines:
 >* possible mentors. And if possible, an easy, medium or hard rating of each project.
 
 # Ideas
-### Project Title: Create library of usage examples
+### Project Title: Create usage examples
 
-**Project Description**: pvlib-python documentation lacks a set of examples that show how pvlib-python can be used for several common use cases in PV power system modeling. Mentors will provide descriptions of the use cases and guidance on the modeling process and content of pvlib-python. 
+**Project Description**: Create iPython notebooks showing how to use pvlib-python for several common use cases for solar power modeling. Priority use cases include:
+* Calculating annual energy for a PV system at a given location and orientation, showing use of different models for plane-of-array irradiance, DC power, and cell temperature.
+* Comparing power output between fixed-tilt and tracking PV systems.
+* Calculating and comparing irradiance from various clear-sky models.
+* Comparing power output from a PV system using different PV panels and/or inverters in the system.
+Mentors will provide detailed descriptions of the use cases, guidance on the modeling process and usage of pvlib-python. 
 
-**Expected Outcome**s: The primary outcome is a set of iPython notebooks. A secondary outcome is to identify how pvlib-python can be improved for usability and flexibility.
+**Expected Outcome**s: The primary outcome is a set of iPython notebooks. A secondary outcome is to identify improvements to pvlib-python for usability and flexibility.
 
-**Skills Required / Preferred**: iPython (required), experience with solar power modeling (preferred but not required)
+**Skills Required / Preferred**: iPython (required), familiarity with solar power modeling preferred, but not required.
 
 **Mentors**: Cliff Hansen, Mark Mikofski, Will Holmgren
 
