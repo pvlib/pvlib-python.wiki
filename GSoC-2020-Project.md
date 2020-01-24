@@ -38,6 +38,17 @@ Mentors will provide detailed descriptions of the use cases, guidance on the mod
 **Difficulty**: Medium
 
 
+### Project Title: Create pvlib-python.org and overhaul documentation
+
+**Project Description**: pvlib-python currently relies on [readthedocs](https://pvlib-python.readthedocs.io/en/stable/) and our documentation pages are not well-organized. Start with a blank page and create effective, beautiful documentation for pvlib-python. 
+
+**Expected Outcome**s: The primary outcome is source code for a set of webpages using MarkDown.
+
+**Skills Required / Preferred**: 
+
+**Mentors**: 
+
+**Difficulty**: Medium
 
 
 # mentors
