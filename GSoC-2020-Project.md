@@ -8,6 +8,7 @@ pvlib-python is the world's most popular open-source library for solar power mod
 
 1. due date for proposals is Feb 5th, target date is mid-January
 2. NumFOCUS GSoC 2020 Coordinator: Mridul Seth <seth.mridul@gmail.com>
+1. The NumFOCUS umbrella gsoc repo is here: https://github.com/NumFOCUS/gsoc -- make sure ideas page (this), contact, source code, and main site links are correct
 3. examples of other proposals here: https://github.com/pymc-devs/pymc3/wiki/GSoC-2020-projects
 4. official Google guidelines here: https://google.github.io/gsocguides/mentor/defining-a-project-ideas-list
 
