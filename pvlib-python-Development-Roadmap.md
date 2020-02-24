@@ -45,6 +45,8 @@ The `pvlib.iotools` package provides convenient access to weather file formats a
 
 - [x] NREL MIDC
 - [x] [EU PVGIS](https://re.jrc.ec.europa.eu/)
+  * [x] TMY
+  * [ ] hourly radiation
 - [ ] SoDa Pro offers EU Copernicus/ECMWF CAMS/MCCLEAR, NASA MERRA2 & SSE, and even MeteoNorm
   * [ ] [SoDa-Pro CAMS](http://www.soda-pro.com/help/cams-services/cams-radiation-service/automatic-access#xml)
   * [ ] [SoDa-Pro MCCLEAR](http://www.soda-pro.com/help/cams-services/cams-mcclear-service/automatic-access)
@@ -75,7 +77,8 @@ Solar power modeling is really a small part of a much larger model. More and mor
 * Spectral mismatch using SMARTS and [NREL Bird Simple Spectral model SPECTRL2](https://www.nrel.gov/grid/solar-resource/spectral.html)
   - port of NREL SPECTRL2 FORTRAN or spreadsheet implementations
   - SMARTS wrapper [#857](https://github.com/pvlib/pvlib-python/issues/857)
-
+* Synthetic generation of high frequency weather data, or hourly data from monthly
+* GIS support -- incorporate and read USGIS, ESRI, and SRTM data
 
 ## Technical vision for next major releases
 
