@@ -52,7 +52,7 @@ Mentors will provide detailed descriptions of the use cases, guidance on the mod
 
 ## Mentors
 
-1. Will Holmgren <holmgren@email.arizona.edu?
+1. Will Holmgren <holmgren@email.arizona.edu>
 2. Cliff Hansen <cwhanse@sandia.gov>
 3. Mark Mikofski <mikofski@berkeley.edu>
 
