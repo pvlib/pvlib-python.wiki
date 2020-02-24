@@ -59,6 +59,23 @@ The `pvlib.iotools` package provides convenient access to weather file formats a
   * [ ] Individual site years (1991-2010) data
   * [x] TMY2 (1961-1990) and individual site years data
 
+## The next level
+Solar power modeling is really a small part of a much larger model. More and more, solar + storage, GIS, grid integration, and other system level modeling are becoming more important. This list of goals represents the next level of pvlib development that encapsulates the complete solar power model.
+
+* Energy storage & storage -- Dispatch algorithms, degradation, charge and discharge rates, time of day and net-energy metering, load-shifting, voltage & frequency regulation, and demand-response charges
+* Load data integration -- there are sources of load data that can be used in system-level models
+* Long term degradation and other losses -- provide a mechanism for loss-tree accounting
+  - reactive power, availability, and curtailment
+  - DC & AC collector losses
+  - transformer load/no-load efficiency
+  - snow & soil models [#577](https://github.com/pvlib/pvlib-python/issues/577)
+* Inverter temperature and elevation dependence [#85](https://github.com/pvlib/pvlib-python/issues/85)
+* Port of [Sandia grid-connected PV inverter model](https://energy.sandia.gov/wp-content/gallery/uploads/Performance-Model-for-Grid-Connected-Photovoltaic-Inverters.pdf) parameter generation [#886](https://github.com/pvlib/pvlib-python/pull/886)
+* Uncertainty -- Monte Carlo and/or linear combinations to find p90 level of exceedance
+* Spectral mismatch using SMARTS and [NREL Bird Simple Spectral model SPECTRL2](https://www.nrel.gov/grid/solar-resource/spectral.html)
+  - port of NREL SPECTRL2 FORTRAN or spreadsheet implementations
+  - SMARTS wrapper [#857](https://github.com/pvlib/pvlib-python/issues/857)
+
 
 ## Technical vision for next major releases
 
