@@ -78,7 +78,7 @@ Solar power modeling is really a small part of a much larger model. More and mor
   - port of NREL SPECTRL2 FORTRAN or spreadsheet implementations
   - SMARTS wrapper [#857](https://github.com/pvlib/pvlib-python/issues/857)
 * Synthetic generation of high frequency weather data, or hourly data from monthly
-* GIS support -- incorporate and read USGIS, ESRI, and SRTM data
+* GIS support -- incorporate and read USGS, ESRI, and SRTM data
 
 ## Technical vision for next major releases
 
