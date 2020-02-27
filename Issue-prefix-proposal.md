@@ -25,3 +25,7 @@ Using a common set of guidelines can help organize issues which may allow them t
 # Disclaimer
 
 This is a proposal. This is not an requirement. These are just suggestions. Feel free to edit this wiki to add, alter, or remove anything as you see fit.
+
+# Comments
+
+@wholmgren: What's the point of doing this when we already use github labels? I've never understood why numpy/scipy/pandas do this in addition to labels.
