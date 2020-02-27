@@ -1,5 +1,11 @@
 Please add a link and a brief description for projects or publications that use pvlib-python. We keep the list in reverse chronological order.
 
+The preferred citation for pvlib python is
+
+* William F. Holmgren, Clifford W. Hansen, and Mark A. Mikofski. "pvlib python: a python package for modeling solar energy systems." Journal of Open Source Software, 3(29), 884, (2018). doi: [https://doi.org/10.21105/joss.00884](https://doi.org/10.21105/joss.00884). 
+
+Link to [Google scholar](https://scholar.google.com/scholar?cites=1786955882597443767&as_sdt=805&sciodt=0,3&hl=en) citations of Holmgren, Hansen, and Mikofski (2018).
+
 ## 2017
 * Evaluation of statistical learning configurations for gridded solar irradiance forecasting. D. Gagne et al., Solar Energy, *157*, 383-393 (2017). doi: [10.1016/j.solener.2017.04.031](http://dx.doi.org/10.1016/j.solener.2017.04.031)
 * Optimal interpolation of satellite and ground data for irradiance nowcasting at city scales. A. Lorenzo et al. Solar Energy, *144*, 466 (2017). doi: [10.1016/j.solener.2017.01.038](http://dx.doi.org/10.1016/j.solener.2017.01.038)
