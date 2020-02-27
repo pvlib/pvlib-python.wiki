@@ -9,16 +9,16 @@ Below is a list of ideas of projects that GSoC participants can choose to work o
 
 ### Project Title: Create usage examples
 
-**Project Description**: Create iPython notebooks showing how to use pvlib-python for several common use cases for solar power modeling. Priority use cases include:
+**Project Description**: Create python scripts, jupyter notebooks, or stack overflow Q/A showing how to use pvlib-python for several common use cases for solar power modeling. Priority use cases include:
 * Calculating annual energy for a PV system at a given location and orientation, showing use of different models for plane-of-array irradiance, DC power, and cell temperature.
 * Comparing power output between fixed-tilt and tracking PV systems.
 * Calculating and comparing irradiance from various clear-sky models.
 * Comparing power output from a PV system using different PV panels and/or inverters in the system.
 Mentors will provide detailed descriptions of the use cases, guidance on the modeling process and usage of pvlib-python. 
 
-**Expected Outcomes**: The primary outcome is a set of iPython notebooks. A secondary outcome is to identify improvements to pvlib-python for usability and flexibility.
+**Expected Outcomes**: The primary outcome is a set of python scripts in [docs/examples](https://github.com/pvlib/pvlib-python/tree/master/docs/examples), notebooks in [docs/tutorials](https://github.com/pvlib/pvlib-python/tree/master/docs/tutorials), or questions and answers on [stackoverflow](https://stackoverflow.com/questions/tagged/pvlib). A secondary outcome is to identify improvements to pvlib-python for usability and flexibility.
 
-**Skills Required / Preferred**: iPython (required), familiarity with solar power modeling preferred, but not required.
+**Skills Required / Preferred**: python (required), familiarity with solar power modeling preferred, but not required.
 
 **Mentors**: Cliff Hansen, Mark Mikofski, Will Holmgren
 
