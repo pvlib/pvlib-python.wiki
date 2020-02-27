@@ -1,1 +1,1 @@
-Please the individual wiki pages.
+Please see the individual wiki pages.
