@@ -25,15 +25,15 @@ Mentors will provide detailed descriptions of the use cases, guidance on the mod
 **Difficulty**: Medium
 
 
-### Project Title: Create pvlib-python.org and overhaul documentation
+### Project Title: Overhaul documentation
 
-**Project Description**: pvlib-python currently relies on [readthedocs](https://pvlib-python.readthedocs.io/en/stable/) and our documentation pages are not well-organized. Start with a blank page and create effective, beautiful documentation for pvlib-python. 
+**Project Description**: pvlib python documentation pages are not well-organized. Start with a blank page and create effective, beautiful documentation for pvlib python. Examples of documentation to emulate include [SunPy](https://docs.sunpy.org/en/stable/).
 
-**Expected Outcomes**: The primary outcome is source code for a set of webpages using MarkDown.
+**Expected Outcomes**: The primary outcome is source code for a set of documentation pages. Most source code will be in ReStructuredText format.
 
-**Skills Required / Preferred**: 
+**Skills Required / Preferred**: Required: Technical writing. Preferred: Familiarity with python, sphinx, doctests, solar power modeling
 
-**Mentors**: 
+**Mentors**: Cliff Hansen, Will Holmgren
 
 **Difficulty**: Medium
 
