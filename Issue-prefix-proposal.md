@@ -1,6 +1,6 @@
 # Proposal
 
-Issues and pull requests can be prefixed to help maintainers and contributors identify them quickly.
+Issues and pull requests can be prefixed to help maintainers and contributors identify them quickly. These prefixes can be replaced with labels by the maintainers as needed. Note: only maintainers can add GitHub labels, so prefixes can be used by contributors to signify their intent.
 
 ## Proposed prefixes
 |prefix|meaning|
