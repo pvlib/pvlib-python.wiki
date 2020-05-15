@@ -2,8 +2,6 @@
 
 Authors: Cliff Hansen, Will Holmgren
 
-Date: September 2019
-
 pvlib python is a set of documented functions and classes for simulating the performance of photovoltaic energy systems.
 This page defines features and capabilities to be implemented in the next few versions.
 
@@ -86,23 +84,30 @@ Solar power modeling is really a small part of a much larger model. More and mor
 * Refactoring API.
     * Cleaning up the existing API will allow us to build on a better foundation.
     * Refactor to better follow the modeling steps diagram: iam.py, transposition.py, etc. 
-    * Edit variable/function names for consistency. Expand and follow https://pvlib-python.readthedocs.io/en/stable/variables_style_rules.html
+    * When easily done along with the above refactoring, edit variable/function names for consistency. 
+          * Don't over do it in 0.8.
+    * Expand and follow https://pvlib-python.readthedocs.io/en/stable/variables_style_rules.html
+* Other development
+    * Fix the reported [issues](https://github.com/sandialabs/MATLAB_PV_LIB/issues/22#issue-406873247) with single axis tracking (reported for PVLib Matlab).
 
-* ModelChain refactoring/replacement. Some options:
+### v0.9
+* Continued refactoring API
+    * Change variable/function names for consistency within library and possibly with [pv-terms](https://github.com/DuraMAT/pv-terms)
+    * Expand and follow https://pvlib-python.readthedocs.io/en/stable/variables_style_rules.html
+
+* New models
+    * Add models for irradiance and DC current loss mechanisms: local shading, snow, soiling, mismatch, DC resistance.
+    * Add a bifacial modeling module, or perhaps make bifacial.py in its own repository.
+
+* ModelChain refactoring or alternative. Some options:
     * Refactor ModelChain into a base class and child classes that implement specific use cases. Don’t repeat the mistakes of the early SAPM and Singlediode versions of the ModelChain! 
     * Write task graphs using a framework such as dask.
     * The Solar Forecast Arbiter's pvmodel functional design pattern could be extended.
     * Explore Mark Campanelli’s  [plug-in idea](https://github.com/pvlib/pvlib-python/issues/373)
 
 * Other development
-    * Fix the reported [issues](https://github.com/sandialabs/MATLAB_PV_LIB/issues/22#issue-406873247) with single axis tracking (reported for PVLib Matlab).
     * Improve consistency of function input/output types. Remove code like “if isinstance(data, pd.Series): return pd.Series(result)”. Ideally, these type conversions should become unnecessary as numpy and pandas become more friendly. They currently prevent use of different data structures such as ndarray with ndim > 2, xarray, dask, etc.
     * Replace DataFrame output with tuple, dict, or dict-like structure that can handle arbitrary input.
-
-### v0.9
-* New models
-    * Add models for irradiance and DC current loss mechanisms: local shading, snow, soiling, mismatch, DC resistance.
-    * Add a bifacial modeling module, or perhaps make bifacial.py in its own repository.
 
 * pvlib family of projects
     * Create a family of projects under the pvlib organization, for use cases other than predicting PV system output: forecasting, analysis of PV data, model fitting/parameter estimation.
@@ -121,5 +126,4 @@ Solar power modeling is really a small part of a much larger model. More and mor
 * Testing
     * Unify test CI into azure (or new github services)
     * Performance benchmarking (maybe airspeed velocity on a VM on UA’s Arbiter server?) https://github.com/pvlib/pvlib-python/issues/419
-    * Add os x tests, no extras tests
     * Review tests to ensure physical validity (many test outputs are copy/paste and only protect against unanticipated code changes)
