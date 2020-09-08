@@ -46,16 +46,16 @@ Choose one of the options below for making the release.
 
 1. Bring your clone up to date with the `pvlib` remote (see above)
 2. Create a git tag: `git tag v0.6.0`
-2. Push the tag: `git push pvlib [the-tag-name]` TravisCI will build the package and push it to PyPI. 
+2. Push the tag: `git push pvlib [the-tag-name]` GitHub actions will build the package and push it to PyPI. 
 2. Make the GitHub release using the [releases page](https://github.com/pvlib/pvlib-python/releases). The tag must be the same as was previously pushed. The title is the version name. The description can be a link to the version-specific whats new section on readthedocs e.g. [v0.5.2](https://pvlib-python.readthedocs.io/en/latest/whatsnew.html#v0-5-2-may-13-2018)
 
 
-After the TravisCI build finished, the new version will be installable with ``pip install pvlib``. Test it!
+After the GitHub action finishes, the new version will be installable with ``pip install pvlib``. Test it!
 
 
 ## Manual Upload to PyPI
 
-As of September 2018, TravisCI is configured to automatically push tagged commits to PyPI. So, manual upload should not usually be necessary for pvlib releases. But if you need to...
+A GitHub action is configured to automatically push tagged commits to PyPI. So, manual upload should not usually be necessary for pvlib releases. But if you need to...
 
 From the root pvlib-python directory:
 
@@ -73,12 +73,12 @@ The package is now installable with ``pip install pvlib``. Test it!
 1. Activate the base conda environment ``conda activate base``.
 1. In a non-pvlib directory, ``conda skeleton pypi pvlib``.
 2. Add the following packages to ``pvlib/meta.yaml`` under both ``host`` and ``run``:     
-    - scipy
+    - statsmodels
     - pytables
     - numba
     - ephem
 2. Add ``noarch: python`` to the ``build`` section.
-2. Build the package for the "noarch" system type (compatible with Linux, Mac, and Windows) and for multiple Python versions. ``conda build --py 3.5 --py 3.6 --py 3.7 pvlib/``
+2. Build the package for the "noarch" system type (compatible with Linux, Mac, and Windows) and for multiple Python versions. ``conda build --py 3.6 --py 3.7 --py 3.8 pvlib/``
 2. Upload to Anaconda.org: ``anaconda upload -u pvlib ~/miniconda3/conda-bld/noarch/pvlib-0.6.0a2-py_0.tar.bz2``
 
 The package is now installable with ``conda install -c pvlib pvlib``
