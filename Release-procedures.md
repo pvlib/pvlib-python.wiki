@@ -40,7 +40,7 @@ Choose one of the options below for making the release.
 
 ### From GitHub
 
-1. Make the GitHub release using the [releases page](https://github.com/pvlib/pvlib-python/releases). The tag should be e.g. `v0.6.0`. The title is the version name. The description can be a link to the version-specific whats new section on readthedocs e.g. [v0.5.2](https://pvlib-python.readthedocs.io/en/latest/whatsnew.html#v0-5-2-may-13-2018). TravisCI will build the package and push it to PyPI. 
+1. Make the GitHub release using the [releases page](https://github.com/pvlib/pvlib-python/releases). The tag should be e.g. `v0.6.0`. The title is the version name. The description can be a link to the version-specific whats new section on readthedocs e.g. [v0.5.2](https://pvlib-python.readthedocs.io/en/latest/whatsnew.html#v0-5-2-may-13-2018). GitHub actions will build the package and push it to PyPI. 
 
 ### From your clone
 
