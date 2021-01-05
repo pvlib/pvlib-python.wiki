@@ -86,7 +86,7 @@ The package is now installable with ``pip install pvlib``. Test it!
     - ephem
     - netcdf4
 2. Add ``noarch: python`` to the ``build`` section.
-2. Build the package for the "noarch" system type (compatible with Linux, Mac, and Windows) and for multiple Python versions. ``conda build --py 3.6 --py 3.7 --py 3.8 pvlib/``
+2. Build the package for the "noarch" system type (compatible with Linux, Mac, and Windows) and for multiple Python versions. ``conda build --py 3.6 --py 3.7 --py 3.8 --py 3.9 pvlib/``
 2. Upload to Anaconda.org: ``anaconda upload -u pvlib ~/miniconda3/conda-bld/noarch/pvlib-0.6.0a2-py_0.tar.bz2``
 
 The package is now installable with ``conda install -c pvlib pvlib``
