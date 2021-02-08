@@ -6,7 +6,7 @@ The preferred citation for pvlib python is
 
 Link to [Google scholar](https://scholar.google.com/scholar?cites=1786955882597443767&as_sdt=805&sciodt=0,3&hl=en) citations of Holmgren, Hansen, and Mikofski (2018).
 
-##2020
+## 2020
 * Simulation of multi-annual time series of solar photovoltaic power: Is the ERA5-land reanalysis the next big step?. L. Ramirez-Camargo et al., Sustainable Energy Technologies and Assessments, 42, 100829 (2020). doi: [10.1016/j.seta.2020.100829](https://doi.org/10.1016/j.seta.2020.100829)
 
 ## 2017
