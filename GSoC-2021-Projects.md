@@ -1,5 +1,5 @@
 # Introduction
-[pvlib python](https://pvlib-python.readthedocs.io/en/latest/) is the world's most popular open source library for solar power modeling. We are participating in the [2020 Google Summer of Code (GSoC)](https://summerofcode.withgoogle.com/) under the [NumFOCUS GSoC application](https://github.com/numfocus/gsoc/blob/master/README.md). Come help us improve and extend these capabilities, and learn about solar power in the process!
+[pvlib python](https://pvlib-python.readthedocs.io/en/latest/) is an open source library for solar power modeling. We are participating in the [2021 Google Summer of Code (GSoC)](https://summerofcode.withgoogle.com/) under the [NumFOCUS GSoC application](https://github.com/numfocus/gsoc/blob/master/README.md). Come help us improve and extend these capabilities, and learn about solar power in the process!
 
 ## Students
 Please read the [Students contributing guide](https://github.com/numfocus/gsoc/blob/master/CONTRIBUTING-students.md) on the [NumFOCUS GSoC repo](https://github.com/numfocus/gsoc/blob/master/README.md). Also check out the list of pvlib project ideas below!
