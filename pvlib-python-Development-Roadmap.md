@@ -49,7 +49,6 @@ The `pvlib.iotools` package provides convenient access to weather file formats a
   * [ ] [SoDa-Pro CAMS](http://www.soda-pro.com/help/cams-services/cams-radiation-service/automatic-access#xml)
   * [ ] [SoDa-Pro MCCLEAR](http://www.soda-pro.com/help/cams-services/cams-mcclear-service/automatic-access)
   * [ ] [SoDa-Pro MERRA2](http://www.soda-pro.com/help/automatic-access/merra-2)
-- [ ] [World Bank Global Solar Atlas](https://globalsolaratlas.info/map)
 - [x] [DOE Energy Plus](https://energyplus.net/weather)
 - [x] [Ladybug](https://www.ladybug.tools/epwmap/)
 - [ ] [Climate one building](http://climate.onebuilding.org/)
