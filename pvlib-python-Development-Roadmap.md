@@ -44,11 +44,12 @@ The `pvlib.iotools` package provides convenient access to weather file formats a
 - [x] NREL MIDC
 - [x] [EU PVGIS](https://re.jrc.ec.europa.eu/)
   * [x] TMY
-  * [ ] hourly radiation
-- [ ] SoDa Pro offers EU Copernicus/ECMWF CAMS/MCCLEAR, NASA MERRA2 & SSE, and even MeteoNorm
-  * [ ] [SoDa-Pro CAMS](http://www.soda-pro.com/help/cams-services/cams-radiation-service/automatic-access#xml)
-  * [ ] [SoDa-Pro MCCLEAR](http://www.soda-pro.com/help/cams-services/cams-mcclear-service/automatic-access)
-  * [ ] [SoDa-Pro MERRA2](http://www.soda-pro.com/help/automatic-access/merra-2)
+  * [x] hourly radiation
+- [x] SoDa Pro offers EU Copernicus/ECMWF CAMS/MCCLEAR, NASA MERRA2 & SSE, and even MeteoNorm
+  * [x] [SoDa-Pro CAMS](http://www.soda-pro.com/help/cams-services/cams-radiation-service/automatic-access#xml)
+  * [x] [SoDa-Pro MCCLEAR](http://www.soda-pro.com/help/cams-services/cams-mcclear-service/automatic-access)
+- [ ] [NASA MERRA2](https://gmao.gsfc.nasa.gov/reanalysis/MERRA-2/)
+- [ ] [ECMWF ERA5](https://www.ecmwf.int/en/forecasts/datasets/reanalysis-datasets/era5)
 - [x] [DOE Energy Plus](https://energyplus.net/weather)
 - [x] [Ladybug](https://www.ladybug.tools/epwmap/)
 - [ ] [Climate one building](http://climate.onebuilding.org/)
