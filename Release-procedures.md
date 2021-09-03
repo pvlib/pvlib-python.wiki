@@ -115,8 +115,8 @@ It often takes hours for conda-forge to build the new package. Eventually you ca
 ## Publicize release
 
 * Send an announcement to the [pvlib-python Google group](https://groups.google.com/forum/#!forum/pvlib-python).
-* Notify NumFOCUS and ask them to include in a note in the next newsletter. The latest contact as of 2020-04-22 was 
-Walker Chabbott <walker@numfocus.org> ~2019-12-19 was Nicole Foster <nicole@numfocus.org>~ (please update as needed).
+* Notify NumFOCUS and ask them to include in a note in the next newsletter. The latest contact as of 2021-09-03 was Arliss Collins <arliss@numfocus.org> ~2020-04-22 was 
+Walker Chabbott <walker@numfocus.org>~ ~2019-12-19 was Nicole Foster <nicole@numfocus.org>~ (please update as needed).
 * Optionally send announcements to [NumFOCUS Google group](https://groups.google.com/forum/#!forum/numfocus) and [PyData Google group](https://groups.google.com/forum/#!forum/pydata). The easiest way to update all Google groups at the same time is to send a single email to all 3 simultaneously, as long as you are a member from the same Google account to all 3 groups.
 * Also optionally send an email to the following Python mailing lists: scipy-user@python.org, numpy-discussion@python.org, python-announce-list@python.org after registering for each list. Same as with Google groups, it's easiest to send one email to all 3 lists at the same time.
 * Here's an example email template:
