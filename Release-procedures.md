@@ -35,7 +35,7 @@ It's no big deal to make multiple pre-releases.
    2. ``pip install pvlib --pre``
    2. ``python -c 'import pvlib'``
 
-
+https://en.wikipedia.org/wiki/Pvlib_python
 ## Final release
 
 1. Finalize the whatsnew file using the standard pull request process:
@@ -148,6 +148,9 @@ Users are advised to read the release notes before updating.
 
 ## Update Zenodo badge
 1. Edit DOI in README.md to display the Zenodo identifier for the release. The identifier is found at zenodo.org, search for pvlib.
+
+## Update Wikipedia version
+1. Edit the infobox on the [wikipedia page](https://en.wikipedia.org/wiki/Pvlib_python) to list the new version.
 
 ## Start new version
 
