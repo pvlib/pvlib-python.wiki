@@ -24,7 +24,7 @@ Below is a list of project ideas that we think could make good GSoC projects.  A
 
 **Expected Outcomes**: The primary outcome is a set of python scripts in [docs/examples](https://github.com/pvlib/pvlib-python/tree/master/docs/examples).  A secondary outcome is to identify improvements to pvlib-python for usability and flexibility.
 
-**Skills Required / Preferred**: python (required), familiarity with solar power modeling preferred, but not required.
+**Skills Required / Preferred**: some python required, familiarity with solar power modeling preferred, but not required.
 
 **Length**: Flexbile (scales with number of new examples)
 
@@ -37,7 +37,7 @@ Below is a list of project ideas that we think could make good GSoC projects.  A
 
 **Expected Outcomes**: One or more pvlib modules is fully covered by asv benchmarks
 
-**Skills Required / Preferred**: python (required), curiosity, desire to learn, knowledge of asv, profiling, or benchmarks desirable
+**Skills Required / Preferred**: some python required, curiosity, desire to learn, knowledge of asv, profiling, or benchmarks desirable
 
 **Length**: Flexible (scales with number of benchmarked modules)
 
@@ -50,7 +50,7 @@ Below is a list of project ideas that we think could make good GSoC projects.  A
 
 **Expected Outcomes**: A new repository in the pvlib organization implementing the parameter extraction process, and ideally a scheduled GitHub Action to execute the process ~weekly.
 
-**Skills Required / Preferred**: python (required), PV I-V modeling a plus
+**Skills Required / Preferred**: some python required, PV I-V modeling a plus
 
 **Length**: Long
 
