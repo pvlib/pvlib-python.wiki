@@ -26,7 +26,7 @@ Below is a list of project ideas that we think could make good GSoC projects.  A
 
 **Skills Required / Preferred**: some python required, familiarity with solar power modeling preferred, but not required.
 
-**Length**: Flexbile (scales with number of new examples)
+**Length**: Flexible (scales with number of new examples)
 
 
 ---
