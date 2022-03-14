@@ -3,10 +3,21 @@
 
 The goal of GSoC is to help get people started in the open-source world.  Our 2021 GSoC contributor described his experience working with pvlib [here](https://predictablysunny.com/posts/gsoc_project_summary/).
 
+NOTE: unlike previous years, applicants need not be a currently-enrolled student.  You can read more about eligibility [here](https://summerofcode.withgoogle.com/get-started).
+
 ## Contributing guide
 Please read the [Students contributing guide](https://github.com/numfocus/gsoc/blob/master/CONTRIBUTING-students.md) on the [NumFOCUS GSoC repo](https://github.com/numfocus/gsoc/blob/master/README.md). Also check out the list of pvlib project ideas below!
 
-NOTE: unlike previous years, applicants need not be a currently-enrolled student.  You can read more about eligibility [here](https://summerofcode.withgoogle.com/get-started).
+Your next steps should be something like this:
+
+1. Pick a project idea you find interesting and relevant to your skill set.  The following section has some ideas, but you're welcome to come up with your own project idea as well!
+2. Come up with some specific goals for the project.  For example, using the "pvlib example gallery" idea below, a specific goal might look like "A new example using `pvlib.irradiance.xyz` to do XYZ".
+4. Use these specific goals to start putting together a proposal draft.  For inspiration, see this good proposal from 2021: [link](https://docs.google.com/document/d/1R06lkN-eEI7z-etUzsAxMT20o2-ny9iE0Q-sTzC6Xi8)
+5. Get feedback on your draft by posting a new thread in the pvlib [google group](https://groups.google.com/g/pvlib-python).  It's okay if the draft is still a work in progress!
+
+If you have questions, feel free to ask on our google group or directly (mentor contact info is at the bottom of this page).
+
+The application period for GSoC 2022 is April 4-19 1800 UTC.
 
 ## Ideas
 Below is a list of project ideas that we think could make good GSoC projects.  Applicants are welcome to submit proposals for other project ideas, but we strongly encourage you to discuss your project idea with us in advance of submitting your proposal.  To get feedback on a project idea, or a draft proposal, please start a new thread in the pvlib [google group](https://groups.google.com/g/pvlib-python).
