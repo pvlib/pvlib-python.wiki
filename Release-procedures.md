@@ -78,7 +78,7 @@ The package is now installable with ``pip install pvlib``. Test it!
 
 1. Activate the base conda environment ``conda activate base``.
 1. In a non-pvlib directory, ``conda skeleton pypi pvlib``.
-    - This step can be tricky to get working.  This command worked for the 0.9.2 release: `conda skeleton pypi pvlib --extra-specs setuptools_scm --extra-specs scipy==1.5 --python-version 3.6`.  You will likely need at least the `--extra-specs setuptools_scm` if not the rest.
+    - This step can be tricky to get working.  This command worked for the 0.9.2 release: `conda skeleton pypi pvlib --extra-specs setuptools_scm --extra-specs scipy==1.5 --python-version 3.6`.  
 2. Add some optional dependencies to ``pvlib/meta.yaml`` under both ``host`` and ``run``. Check packages against the conda-forge meta.yaml discussed below. Packages may include:     
     - statsmodels
     - numba
@@ -86,8 +86,10 @@ The package is now installable with ``pip install pvlib``. Test it!
     - netcdf4
     - setuptools_scm (under `host`)
 2. Add ``noarch: python`` to the ``build`` section.
+2. You may need to delete much of the `test` section.  Compare with the `conda-forge` recipe in the next section.
 2. Build the package for the "noarch" system type (compatible with Linux, Mac, and Windows) and for multiple Python versions. ``conda build --py 3.7 --py 3.8 --py 3.9 --py 3.10 pvlib/``
 2. Upload to Anaconda.org: ``anaconda upload -u pvlib ~/miniconda3/conda-bld/noarch/pvlib-0.6.0a2-py_0.tar.bz2``
+    - May need `conda install anaconda-client` for `anaconda` to be available.
 
 The package is now installable with ``conda install -c pvlib pvlib``
 
