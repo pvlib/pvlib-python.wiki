@@ -103,7 +103,7 @@ Then test it on another kind of operating system, if possible.
 
 1. Fork the [pvlib-python-feedstock](https://github.com/conda-forge/pvlib-python-feedstock).
 2. Update the ``recipe/meta.yaml`` file with the new version and the md5 hash of the .tar.gz file.
-2. Double check the version numbers of packages specified in ``recipe/meta.yaml`` E.g. numpy, pandas. Update version numbers if necessary.
+2. Double check the version numbers of packages specified in ``recipe/meta.yaml`` E.g. numpy, pandas. Update version numbers if necessary.  Make sure to add any new dependencies, including build-time dependencies like `setuptools_scm`.  Dependencies in both `setup.py` and `pyproject.toml` are relevant here.
 2. Make a pull request with the update.
 2. Complete the check marks on the conda-forge pull request template.
 2. Merge the pull request (assuming the tests pass). 
