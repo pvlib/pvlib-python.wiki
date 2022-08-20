@@ -148,8 +148,8 @@ Users are advised to read the release notes before updating.
 ```
 
 
-## Update Zenodo badge
-1. Edit DOI in README.md to display the Zenodo identifier for the release. The identifier is found at zenodo.org, search for pvlib.
+## Check the Zenodo integration
+1. Check that Zenodo successfully detected and imported the new version.  The DOI in README.md should already automatically link to the latest version.
 
 ## Update Wikipedia version
 1. Edit the infobox on the [wikipedia page](https://en.wikipedia.org/wiki/Pvlib_python) to list the new version.
