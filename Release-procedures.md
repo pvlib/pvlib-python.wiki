@@ -78,6 +78,7 @@ The package is now installable with ``pip install pvlib``. Test it!
 
 1. Activate the base conda environment ``conda activate base``.
 1. In a non-pvlib directory, ``conda skeleton pypi pvlib``.
+    - This step can be tricky to get working.  This command worked for the 0.9.2 release: `conda skeleton pypi pvlib --extra-specs setuptools_scm --extra-specs scipy==1.5 --python-version 3.6`.  You will likely need at least the `--extra-specs setuptools_scm` if not the rest.
 2. Add some optional dependencies to ``pvlib/meta.yaml`` under both ``host`` and ``run``. Check packages against the conda-forge meta.yaml discussed below. Packages may include:     
     - statsmodels
     - pytables
