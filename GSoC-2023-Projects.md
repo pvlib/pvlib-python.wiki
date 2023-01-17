@@ -37,7 +37,7 @@ Below is a list of project ideas that we think could make good GSoC projects.  A
 
 **Skills Required / Preferred**: some python required, familiarity with solar power modeling preferred, but not required.
 
-**Mentors**: Kevin Anderson, Mark Mikofski
+**Mentors**: TBD
 
 **Length**: 175 or 350 hour, depending on number of examples
 
@@ -53,7 +53,7 @@ Below is a list of project ideas that we think could make good GSoC projects.  A
 
 **Skills Required / Preferred**: some python required, curiosity, desire to learn, knowledge of asv, profiling, or benchmarks desirable
 
-**Mentors**: Kevin Anderson, Mark Mikofski
+**Mentors**: TBD
 
 **Length**: 175 or 350 hour, depending on number of benchmarked modules
 
@@ -69,7 +69,7 @@ Below is a list of project ideas that we think could make good GSoC projects.  A
 
 **Skills Required / Preferred**: some python required, PV I-V modeling a plus
 
-**Mentors**: Kevin Anderson, Mark Mikofski
+**Mentors**: TBD
 
 **Length**: 350 hours
 
