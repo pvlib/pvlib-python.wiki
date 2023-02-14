@@ -39,7 +39,7 @@ Below is a list of project ideas that we think could make good GSoC projects.  A
 
 **Mentors**: TBD
 
-**Length**: 175 or 350 hour, depending on number of examples
+**Length**: 175 hours
 
 **Difficulty**: Easy
 
@@ -55,7 +55,7 @@ Below is a list of project ideas that we think could make good GSoC projects.  A
 
 **Mentors**: TBD
 
-**Length**: 175 or 350 hour, depending on number of benchmarked modules
+**Length**: 175 hours
 
 **Difficulty**: Medium
 
