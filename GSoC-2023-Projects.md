@@ -3,7 +3,9 @@
 
 The goal of GSoC is to help get people started in the open-source world.  Our 2021 GSoC contributor described his experience working with pvlib [here](https://predictablysunny.com/posts/gsoc_project_summary/).
 
-NOTE: unlike previous years, applicants need not be a currently-enrolled student.  You can read more about eligibility [here](https://summerofcode.withgoogle.com/get-started).  However, because pvlib is for a rather niche scientific/engineering topic, we are unlikely to accept a proposal from anyone without relevant solar background.
+NOTE: unlike previous years, applicants need not be a currently-enrolled student.  You can read more about eligibility [here](https://summerofcode.withgoogle.com/get-started).
+
+However, **because pvlib is for a rather niche scientific/engineering topic, we are very unlikely to accept a proposal from anyone without relevant solar background**.
 
 ## Contributing guide
 Please read the [Students contributing guide](https://github.com/numfocus/gsoc/blob/master/CONTRIBUTING-students.md) on the [NumFOCUS GSoC repo](https://github.com/numfocus/gsoc/blob/master/README.md). Also check out the list of pvlib project ideas below!
@@ -35,7 +37,7 @@ Below is a list of project ideas that we think could make good GSoC projects.  A
 
 **Expected Outcomes**: The primary outcome is a set of python scripts in [docs/examples](https://github.com/pvlib/pvlib-python/tree/master/docs/examples).  A secondary outcome is to identify improvements to pvlib-python for usability and flexibility.
 
-**Skills Required / Preferred**: some python required, familiarity with solar power modeling preferred, but not required.
+**Skills Required / Preferred**: some python required, familiarity with solar power modeling.
 
 **Mentors**: TBD
 
@@ -67,7 +69,7 @@ Below is a list of project ideas that we think could make good GSoC projects.  A
 
 **Expected Outcomes**: A new repository in the pvlib organization implementing the parameter extraction process, and ideally a scheduled GitHub Action to execute the process ~weekly.
 
-**Skills Required / Preferred**: some python required, PV I-V modeling a plus
+**Skills Required / Preferred**: some python required, familiarity with PV I-V modeling
 
 **Mentors**: TBD
 
