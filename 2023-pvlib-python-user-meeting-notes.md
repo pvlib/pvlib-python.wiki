@@ -1,0 +1,36 @@
+At the 2023 PVPMC, we held a pvlib-python user's group meeting. We collected ideas for new features and examples for pvlib-python. Here are the results with upvotes (+) as indicated by those participating in the user's meeting.
+
+The notes are organized as checkboxes in the hope that some of these items can be addressed through code contributions.
+
+Some of the Examples also suggest the need for improved models.
+
+Modeling enhancements:
+- [ ] Simple LCOE calculation based on scalars and escalators.
+- [ ] Horizon shading effects.
+- [ ] Shade modeling (consider GPU acceleration).
+- [ ] Add uncertainty propagation and analysis.
+- [ ] Models for tracker dynamics (e.g. effects of intermittent tracker movements).
+- [ ] Conversion of POA global irradiance to effective irradiance (accounts for reflections and spectrum), or decompose POA global to components.
+- [ ] Simple model for inverter power factor
+- [ ] Models for off-maximum power point (MPP), clipping and curtailment (+)
+- [ ] Account for inverter MPPT voltage range (+)
+
+For iotools:
+- [ ] Fetch precipitation data for a location. ++
+- [ ] Import PAN and OND files (these are the Pvsyst files for modules and inverters). ++
+- [ ] Download AOD data
+
+For ivtools:
+- [ ] Functions for cell and module mismatch calculations
+
+Data manipulation:
+- [ ] Fill gaps in data.
+
+Examples:
+- [ ] Effects of far shading on beam and diffuse irradiance.
+- [ ] Improve and update inverter models.
+- [ ] Simulate microinverters with accurate handling of clipping, DC current and DC voltage limits.
+- [ ] Modeling of short term losses (LID, mismatch, ...)
+- [ ] Model near shading (linear losses and detailed losses).
+- [ ] Model a repowering scenario, where a system's modules are replaced.
+- [ ] Connect pvlib-python with PySAM's financial calculations.
