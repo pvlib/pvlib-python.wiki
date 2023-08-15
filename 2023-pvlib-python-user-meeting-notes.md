@@ -16,7 +16,8 @@ Modeling enhancements:
 - [ ] Account for inverter MPPT voltage range (+)
 
 For iotools:
-- [ ] Fetch precipitation data for a location. ++
+- [x] Fetch precipitation data for a location. ++
+  * [PR #1767](https://github.com/pvlib/pvlib-python/pull/1767) added functions to fetch daily PRISM, NRCC, and ground station precipitation data
 - [ ] Import PAN and OND files (these are the Pvsyst files for modules and inverters). ++
 - [ ] Download AOD data
 
