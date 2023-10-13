@@ -19,6 +19,7 @@ For iotools:
 - [x] Fetch precipitation data for a location. ++
   * [PR #1767](https://github.com/pvlib/pvlib-python/pull/1767) added functions to fetch daily PRISM, NRCC, and ground station precipitation data
 - [ ] Import PAN and OND files (these are the Pvsyst files for modules and inverters). ++
+  * [PR #1749](https://github.com/pvlib/pvlib-python/pull/1749) added functions to parse PAN & OND files into python data structures
 - [ ] Download AOD data
 
 For ivtools:
@@ -29,6 +30,7 @@ Data manipulation:
 
 Examples:
 - [ ] Effects of far shading on beam and diffuse irradiance.
+  * [PR #1849](https://github.com/pvlib/pvlib-python/pull/1849) added a gallery example for simple DNI adjustment for far shading
 - [ ] Improve and update inverter models.
 - [ ] Simulate microinverters with accurate handling of clipping, DC current and DC voltage limits.
 - [ ] Modeling of short term losses (LID, mismatch, ...)
