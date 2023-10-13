@@ -7,6 +7,7 @@ Some of the Examples also suggest the need for improved models.
 Modeling enhancements:
 - [ ] Simple LCOE calculation based on scalars and escalators.
 - [ ] Horizon shading effects.
+  * [PR #1395](https://github.com/pvlib/pvlib-python/pull/1395) added a function to retrieve PVGIS horizon profiles
 - [ ] Shade modeling (consider GPU acceleration).
 - [ ] Add uncertainty propagation and analysis.
 - [ ] Models for tracker dynamics (e.g. effects of intermittent tracker movements).
