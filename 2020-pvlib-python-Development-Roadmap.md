@@ -1,4 +1,4 @@
-# pvlib python development roadmap (2021)
+# pvlib python development roadmap (2020)
 
 Authors: Cliff Hansen, Will Holmgren
 
