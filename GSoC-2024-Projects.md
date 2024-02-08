@@ -81,5 +81,6 @@ Below is a list of project ideas that we think could make good GSoC projects.  A
 
 We encourage you to post questions to the pvlib [google group](https://groups.google.com/g/pvlib-python), but if you have a question that you don't want to post publicly, you can also email us directly:
 
-1. Kevin Anderson <ksande@sandia.gov>
-2. Adam R. Jensen <arajen@dtu.dk>
+1. Adam R. Jensen <arajen@dtu.dk>
+2. Kevin Anderson <ksande@sandia.gov>
+
