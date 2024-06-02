@@ -30,7 +30,7 @@ It's no big deal to make multiple pre-releases.
 2. Push the tag to GitHub: `git push pvlib [the-tag-name]` This will trigger Github Actions to deploy the package to PyPI as a prerelease.
 2. Test it:
 
-   2. ``conda create -n pvlibreltest python=3.7``
+   2. ``conda create -n pvlibreltest python=3.8``
    2. ``conda activate pvlibreltest``
    2. ``pip install pvlib --pre``
    2. ``python -c 'import pvlib'``
@@ -84,7 +84,7 @@ The package is now installable with ``pip install pvlib``. Test it!
 
 It sometimes takes hours for conda-forge to build the new package. Eventually you can test it using a procedure like this:
 
-1. ``conda create -n pvlibreltest python=3.7 pvlib -c conda-forge``
+1. ``conda create -n pvlibreltest python=3.8 pvlib -c conda-forge``
 1. ``conda activate pvlibreltest``
 1. ``python -c 'import pvlib'``
 
