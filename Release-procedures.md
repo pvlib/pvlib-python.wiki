@@ -15,6 +15,12 @@ If the last step fails you need to `git checkout -b dirtymaster; git checkout ma
 
 Alternatively, one can use the GitHub Releases interface to accomplish some of the `git tag`/`git push` steps.
 
+## Find broken links
+
+Sphinx allows to check that all external links in the documentation are working properly. For this purpose, a dedicated builder exists: [`linkcheck`](https://www.sphinx-doc.org/en/master/usage/builders/index.html#sphinx.builders.linkcheck.CheckExternalLinksBuilder).
+
+To run this builder, change the working directory to `docs/sphinx` and run `python -m sphinx --builder linkcheck --show-traceback source build/linkcheck`. Let it run to show problems at resolving external links.
+
 ## Pre-releases
 
 Pre-releases help with two things:
