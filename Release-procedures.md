@@ -19,7 +19,10 @@ Alternatively, one can use the GitHub Releases interface to accomplish some of t
 
 Sphinx allows to check that all external links in the documentation are working properly. For this purpose, a dedicated builder exists: [`linkcheck`](https://www.sphinx-doc.org/en/master/usage/builders/index.html#sphinx.builders.linkcheck.CheckExternalLinksBuilder).
 
-To run this builder, change the working directory to `docs/sphinx` and run `python -m sphinx --builder linkcheck --show-traceback source build/linkcheck`. Let it run to show problems at resolving external links.
+To run this builder:
+1. Change the working directory to `docs/sphinx`
+2. Run `python -m sphinx --builder linkcheck --show-traceback source build/linkcheck` (make sure you have `sphinx==7.3`)
+3. Wait ~4 minutes for the builder to finish and show all problems at resolving external links.
 
 ## Pre-releases
 
