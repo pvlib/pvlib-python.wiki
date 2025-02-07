@@ -1,1 +1,1 @@
-Please see the [Contributing guide](https://pvlib-python.readthedocs.io/en/stable/contributing.html) in the documentation.
+Please see the [Contributing guide](https://pvlib-python.readthedocs.io/en/stable/contributing/index.html) in the documentation.
