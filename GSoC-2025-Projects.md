@@ -69,13 +69,13 @@ Below is a list of project ideas that we think could make good GSoC projects, de
 
 ### Project Title: CEC parameter extraction automation
 
-**Project Description**: A key part of the PV modeling ecosystem is the CEC module database.  pvlib uses a processed version of this database produced periodically by the [SAM](https://github.com/nrel/sam) team.  As the underlying CEC database updates over time, it would be nice to be able to automate the SAM team's process so that the processed version is kept updated as well.   This project is to adapt the manual parameter extraction process currently followed by the SAM team and create a robust, automatable codebase that can perform this parameter extraction in a hands-off fashion.
+**Project Description**: A key part of the PV modeling ecosystem is the CEC module database.  pvlib uses a processed version of this database produced periodically by the [SAM](https://github.com/nrel/sam) team.  When the underlying CEC database updates, it would be nice to automate the SAM team's process so that the processed version is updated as well.  This project is to adapt the manual parameter estimation process currently used by the SAM team and create a robust codebase that can perform this parameter estimation in a hands-off fashion.
 
-**Expected Outcomes**: A new repository in the pvlib organization implementing the parameter extraction process, and ideally a scheduled GitHub Action to execute the process ~weekly.
+**Expected Outcomes**: A new repository in the pvlib organization implementing the parameter estimation process, and ideally a scheduled GitHub Action to execute the process.
 
-**Skills Required / Preferred**: some python required, familiarity with PV I-V modeling
+**Skills Required / Preferred**: some experience with optimization required, familiarity with PV I-V modeling preferred
 
-**Mentors**: TBD
+**Mentors**: Cliff Hansen
 
 **Length**: 350 hours
 
@@ -103,3 +103,4 @@ We encourage you to post questions to the pvlib [google group](https://groups.go
 
 1. Adam R. Jensen <arajen@dtu.dk>
 2. Kevin Anderson <ksande@sandia.gov>
+3. Cliff Hansen <cwhanse@sandia.gov>
