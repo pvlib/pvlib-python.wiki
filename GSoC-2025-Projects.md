@@ -67,7 +67,7 @@ Below is a list of project ideas that we think could make good GSoC projects, de
 
 ---
 
-### Project Title: CEC parameter extraction automation
+### Project Title: Automating parameter estimation
 
 **Project Description**: A key part of the PV modeling ecosystem is the CEC module database.  pvlib uses a processed version of this database produced periodically by the [SAM](https://github.com/nrel/sam) team.  When the underlying CEC database updates, it would be nice to automate the SAM team's process so that the processed version is updated as well.  This project is to adapt the manual parameter estimation process currently used by the SAM team and create a robust codebase that can perform this parameter estimation in a hands-off fashion.
 
