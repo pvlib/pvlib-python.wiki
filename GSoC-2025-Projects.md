@@ -92,7 +92,7 @@ Kevin Anderson [ksande@sandia.gov](mailto:ksande@sandia.gov)
 
 **Skills Required / Preferred**: familiarity with various array libraries and automated testing in CI
 
-**Mentors**: Adam R. Jensen <arajen@dtu.dk>, Kevin Anderson <ksande@sandia.gov>
+**Mentors**: Kevin Anderson <ksande@sandia.gov>, Adam R. Jensen <arajen@dtu.dk>
 
 **Length**: 350 hours
 
