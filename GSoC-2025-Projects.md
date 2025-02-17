@@ -43,7 +43,8 @@ Below is a list of project ideas that we think could make good GSoC projects, de
 
 **Skills Required / Preferred**: some python required, familiarity with solar power modeling.
 
-**Mentors**: @adamrjensen, 
+**Mentors**: Adam R. Jensen [arajen@dtu.dk](mailto:arajen@dtu.dk)
+Kevin Anderson [ksande@sandia.gov](mailto:ksande@sandia.gov)
 
 **Length**: 175 hours
 
@@ -59,7 +60,7 @@ Below is a list of project ideas that we think could make good GSoC projects, de
 
 **Skills Required / Preferred**: some python required, curiosity, desire to learn, knowledge of asv, profiling, or benchmarks desirable
 
-**Mentors**: TBD
+**Mentors**: Adam R. Jensen <arajen@dtu.dk>, Kevin Anderson <ksande@sandia.gov>
 
 **Length**: 175 hours
 
@@ -91,7 +92,7 @@ Below is a list of project ideas that we think could make good GSoC projects, de
 
 **Skills Required / Preferred**: familiarity with various array libraries and automated testing in CI
 
-**Mentors**: TBD
+**Mentors**: Adam R. Jensen <arajen@dtu.dk>, Kevin Anderson <ksande@sandia.gov>
 
 **Length**: 350 hours
 
