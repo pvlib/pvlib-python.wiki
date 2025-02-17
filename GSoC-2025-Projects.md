@@ -43,7 +43,7 @@ Below is a list of project ideas that we think could make good GSoC projects, de
 
 **Skills Required / Preferred**: some python required, familiarity with solar power modeling.
 
-**Mentors**: TBD
+**Mentors**: @adamrjensen, 
 
 **Length**: 175 hours
 
