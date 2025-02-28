@@ -76,7 +76,7 @@ Kevin Anderson [ksande@sandia.gov](mailto:ksande@sandia.gov)
 
 **Skills Required / Preferred**: some experience with optimization required, familiarity with PV I-V modeling preferred
 
-**Mentors**: Cliff Hansen
+**Mentors**: Cliff Hansen <cwhanse@sandia.gov>
 
 **Length**: 350 hours
 
