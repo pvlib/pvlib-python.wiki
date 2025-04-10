@@ -31,3 +31,5 @@ This is a proposal. This is not an requirement. These are just suggestions. Feel
 @wholmgren: What's the point of doing this when we already use github labels? I've never understood why numpy/scipy/pandas do this in addition to labels.
 
 @mikofski: Good point, using prefixes may be a relic that predates labels. One reason prefixes might still be useful is because only maintainers can add labels, but the author can edit the title of their issue/PR. Maybe after the maintainer adds labels, the author could remove redundant prefixes. I have abandoned using prefixes, and I noticed that SciPy seems sporadic in their usage. I'm okay with dropping this "proposal".
+
+@echedey-ls: I do like em. Makes it easier to identify if my review will be more meaningful (for example, if they introduce breaking changes or changes to packaging). And it's also easier to come back to them later. Yes, labels work for it too, but they sometimes overlap too many issues and requires clicking through GH filter, I'm lazy for that.
