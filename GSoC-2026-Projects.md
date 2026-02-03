@@ -10,6 +10,9 @@ Previous GSoC contributors have described their experience working with pvlib on
 
 NOTE: applicants no longer need to be a currently enrolled student.  You can read more about eligibility [here](https://summerofcode.withgoogle.com/get-started).
 
+## Notice about AI use
+pvlib allows the use of AI tools, however, any usage must be disclosed. We require participants to use AI tools in a responsible, transparent, and reflective manner, ensuring that these tools support rather than replace their own understanding and contributions. In particular, for the Google Summer of Code program, focus is more on the learning experience rather than the final contributions. Some discussion of the project's general view on AI tools can be found [here](https://github.com/pvlib/pvlib-python/issues/2617).
+
 
 ## Contributing guide
 Please check out the [NumFOCUS GSoC repo](https://github.com/numfocus/gsoc/blob/master/README.md). Also check out the list of pvlib project ideas below!
