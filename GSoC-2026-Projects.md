@@ -42,7 +42,7 @@ Below is a list of project ideas that we think could make good GSoC projects, de
 **Skills Required / Preferred**: some python required, familiarity with solar power modeling.
 
 **Mentors**: Adam R. Jensen [arajen@dtu.dk](mailto:arajen@dtu.dk)
-Rodrigo Amaro E. Silva [rodrigo.amaro_e_silva@minesparis.psl.eu](mailto:rodrigo.amaro_e_silva@minesparis.psl.eu)
+Rodrigo Amaro e Silva [rasilva@ciencias.ulisboa.pt](mailto:rasilva@ciencias.ulisboa.pt)
 
 **Length**: 175 hours
 
@@ -59,7 +59,7 @@ Rodrigo Amaro E. Silva [rodrigo.amaro_e_silva@minesparis.psl.eu](mailto:rodrigo.
 **Skills Required / Preferred**: some python required, curiosity, desire to learn, knowledge of asv, profiling, or benchmarks desirable
 
 **Mentors**: Adam R. Jensen [arajen@dtu.dk](mailto:arajen@dtu.dk)
-Rodrigo Amaro E. Silva [rodrigo.amaro_e_silva@minesparis.psl.eu](mailto:rodrigo.amaro_e_silva@minesparis.psl.eu)
+Rodrigo Amaro e Silva [rasilva@ciencias.ulisboa.pt](mailto:rasilva@ciencias.ulisboa.pt)
 
 **Length**: 175 hours
 
@@ -92,7 +92,7 @@ Rodrigo Amaro E. Silva [rodrigo.amaro_e_silva@minesparis.psl.eu](mailto:rodrigo.
 **Skills Required / Preferred**: familiarity with various array libraries and automated testing in CI
 
 **Mentors**: Adam R. Jensen [arajen@dtu.dk](mailto:arajen@dtu.dk)
-Rodrigo Amaro E. Silva [rodrigo.amaro_e_silva@minesparis.psl.eu](mailto:rodrigo.amaro_e_silva@minesparis.psl.eu)
+Rodrigo Amaro e Silva [rasilva@ciencias.ulisboa.pt](mailto:rasilva@ciencias.ulisboa.pt)
 
 **Length**: 350 hours
 
@@ -103,5 +103,5 @@ Rodrigo Amaro E. Silva [rodrigo.amaro_e_silva@minesparis.psl.eu](mailto:rodrigo.
 We encourage you to post questions to the pvlib [google group](https://groups.google.com/g/pvlib-python), but if you have a question that you don't want to post publicly, you can also email us directly:
 
 1. Adam R. Jensen <arajen@dtu.dk>
-2. Rodrigo Amaro E. Silva <rodrigo.amaro_e_silva@minesparis.psl.eu>
+2. Rodrigo Amaro e Silva <rasilva@ciencias.ulisboa.pt>
 3. Cliff Hansen <cwhanse@sandia.gov>
