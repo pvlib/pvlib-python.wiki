@@ -22,12 +22,12 @@ Your next steps should be something like this:
 1. Pick a project idea you find interesting and relevant to your skill set.  The following section has some ideas, but you're encouraged to develop your own project idea that best fits your interests!
 2. Come up with some specific goals for the project.  For example, using the "pvlib example gallery" idea below, one specific goal might look like "A new example using `pvlib.irradiance.xyz` to do XYZ".
 4. Use these specific goals to start putting together a proposal draft.  For inspiration, see this good proposal from 2021: [link](https://docs.google.com/document/d/1R06lkN-eEI7z-etUzsAxMT20o2-ny9iE0Q-sTzC6Xi8)
-5. Get feedback on your draft by posting a new thread in the pvlib [google group](https://groups.google.com/g/pvlib-python).  It's okay if the draft is still a work in progress!
+5. Contact the mentors listed below to start a discussion on the potential project
 
-If you have questions, feel free to ask on our google group or directly (mentor contact info is at the bottom of this page).
+If you have questions, feel free to write the mentors directly (mentor contact info is at the bottom of this page).
 
 ## Ideas
-Below is a list of project ideas that we think could make good GSoC projects, depending on the applicant.  Applicants are welcome to submit proposals for other project ideas, but we strongly encourage you to discuss your project idea with us in advance of submitting your proposal.  To get feedback on a project idea, or a draft proposal, please start a new thread in the pvlib [google group](https://groups.google.com/g/pvlib-python).
+Below is a list of project ideas that we think could make good GSoC projects, depending on the applicant.  Applicants are welcome to submit proposals for other project ideas, but we strongly encourage you to discuss your project idea with us in advance of submitting your proposal.
 
 
 ---
@@ -102,8 +102,6 @@ Rodrigo Amaro e Silva [rasilva@ciencias.ulisboa.pt](mailto:rasilva@ciencias.ulis
 **Difficulty**: Hard
 
 ## Mentors
-
-We encourage you to post questions to the pvlib [google group](https://groups.google.com/g/pvlib-python), but if you have a question that you don't want to post publicly, you can also email us directly:
 
 1. Adam R. Jensen <arajen@dtu.dk>
 2. Rodrigo Amaro e Silva <rasilva@ciencias.ulisboa.pt>
